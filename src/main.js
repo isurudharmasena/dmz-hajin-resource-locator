@@ -79,6 +79,32 @@ const toggleZonesBtn = document.getElementById('toggle-zones-btn');
 const pinPickerBtn = document.getElementById('pin-picker-btn');
 const cursorCoordsEl = document.getElementById('cursor-coords');
 const hudToastEl = document.getElementById('hud-toast');
+const mobileBackdropEl = document.getElementById('mobile-backdrop');
+const mobileOpenPanelBtn = document.getElementById('mobile-open-panel-btn');
+const closeMobilePanelBtn = document.getElementById('close-mobile-panel-btn');
+const mobileMarkerCountEl = document.getElementById('mobile-marker-count');
+const mobileZonesBtn = document.getElementById('mobile-zones-btn');
+const mobileRecenterBtn = document.getElementById('mobile-recenter-btn');
+const mobileMediaQuery = window.matchMedia('(max-width: 768px)');
+
+function isMobileViewport() {
+  return mobileMediaQuery.matches;
+}
+
+function setMobilePanelOpen(open) {
+  appShellEl.classList.toggle('mobile-panel-open', open);
+  mobileBackdropEl.hidden = !open;
+}
+
+function syncZonesButtons() {
+  toggleZonesBtn.classList.toggle('is-active', showProximityZones);
+  toggleZonesBtn.setAttribute('aria-pressed', String(showProximityZones));
+  toggleZonesBtn.textContent = showProximityZones ? 'Zones: ON' : 'Zones: OFF';
+
+  mobileZonesBtn.classList.toggle('is-active', showProximityZones);
+  mobileZonesBtn.setAttribute('aria-pressed', String(showProximityZones));
+  mobileZonesBtn.textContent = showProximityZones ? 'Zones: ON' : 'Zones: OFF';
+}
 
 function escapeHtml(value) {
   return String(value)
@@ -273,6 +299,7 @@ function renderMarkersAndList() {
 
   const filtered = getFilteredResources();
   markerCountEl.textContent = String(filtered.length);
+  mobileMarkerCountEl.textContent = String(filtered.length);
 
   if (filtered.length === 0) {
     const empty = document.createElement('li');
@@ -373,7 +400,12 @@ function renderMarkersAndList() {
     `;
 
     btn.addEventListener('click', () => {
-      map.flyTo(item.coords, Math.max(map.getZoom(), 0), { duration: 0.45 });
+      if (isMobileViewport()) {
+        setMobilePanelOpen(false);
+      }
+      map.flyTo(item.coords, Math.max(map.getZoom(), isMobileViewport() ? -0.5 : 0), {
+        duration: 0.45,
+      });
       marker.openPopup();
     });
 
@@ -458,12 +490,43 @@ resetViewBtn.addEventListener('click', () => {
   map.fitBounds(bounds);
 });
 
-toggleZonesBtn.addEventListener('click', () => {
+mobileRecenterBtn.addEventListener('click', () => {
+  map.fitBounds(bounds);
+});
+
+function handleToggleZones() {
   showProximityZones = !showProximityZones;
-  toggleZonesBtn.classList.toggle('is-active', showProximityZones);
-  toggleZonesBtn.setAttribute('aria-pressed', String(showProximityZones));
-  toggleZonesBtn.textContent = showProximityZones ? 'Zones: ON' : 'Zones: OFF';
+  syncZonesButtons();
   renderMarkersAndList();
+}
+
+toggleZonesBtn.addEventListener('click', handleToggleZones);
+mobileZonesBtn.addEventListener('click', handleToggleZones);
+
+mobileOpenPanelBtn.addEventListener('click', () => {
+  setMobilePanelOpen(true);
+});
+
+closeMobilePanelBtn.addEventListener('click', () => {
+  setMobilePanelOpen(false);
+});
+
+mobileBackdropEl.addEventListener('click', () => {
+  setMobilePanelOpen(false);
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && appShellEl.classList.contains('mobile-panel-open')) {
+    setMobilePanelOpen(false);
+  }
+});
+
+mobileMediaQuery.addEventListener('change', () => {
+  setMobilePanelOpen(false);
+  setTimeout(() => {
+    map.invalidateSize();
+    map.fitBounds(bounds);
+  }, 150);
 });
 
 pinPickerBtn.addEventListener('click', () => {
@@ -575,6 +638,7 @@ function initPasscodeGate() {
   });
 }
 
+syncZonesButtons();
 syncPinPickerUi();
 renderDashboard();
 initPasscodeGate();
