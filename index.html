@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MW4 DMZ // Hajin Resource Locator</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/tactical-grid.svg" />
+  </head>
+  <body>
+    <div id="auth-gate" class="auth-gate" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <form id="auth-form" class="auth-card" novalidate>
+        <div class="hud-eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>MW4 DMZ // RESTRICTED TAC-MAP</span>
+        </div>
+        <h2 id="auth-title" class="auth-title">Hajin Resource Locator</h2>
+        <p class="auth-subtitle">Enter squad passcode to access the interactive tactical map.</p>
+        <label class="hud-label" for="passcode-input">Passcode</label>
+        <input
+          id="passcode-input"
+          class="hud-input auth-input"
+          type="password"
+          placeholder="Enter passcode..."
+          autocomplete="current-password"
+          required
+          autofocus
+        />
+        <p id="auth-error" class="auth-error" role="alert" hidden></p>
+        <button class="auth-submit-btn" type="submit">Unlock Dashboard</button>
+      </form>
+    </div>
+
+    <div id="app" class="hud-shell is-locked">
+      <aside class="hud-sidebar" aria-label="Tactical Controls">
+        <header class="hud-header">
+          <div class="hud-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>MW4 DMZ // HAJIN TAC-MAP</span>
+          </div>
+          <h1 class="hud-title">Hajin Resource Locator</h1>
+          <p class="hud-subtitle">Interactive loot, safe &amp; manual tracker for Hajin.</p>
+        </header>
+
+        <section class="hud-section">
+          <label class="hud-label" for="search-input">Search Intel</label>
+          <input
+            id="search-input"
+            class="hud-input"
+            type="search"
+            placeholder="Search resource name or POI..."
+            autocomplete="off"
+          />
+        </section>
+
+        <section class="hud-section">
+          <div class="hud-section-head">
+            <span class="hud-label">Rarity Tiers</span>
+            <button id="toggle-all-btn" class="hud-link-btn" type="button">Clear All</button>
+          </div>
+          <div id="rarity-filters" class="rarity-grid" role="group" aria-label="Rarity tier filters"></div>
+        </section>
+
+        <section class="hud-section">
+          <div class="hud-section-head">
+            <span class="hud-label">Categories</span>
+          </div>
+          <div id="category-filters" class="category-list" role="group" aria-label="Category filters"></div>
+        </section>
+
+        <section class="hud-section hud-list-section">
+          <div class="hud-section-head">
+            <span class="hud-label">Visible Pins</span>
+            <span id="marker-count" class="hud-badge">0</span>
+          </div>
+          <ul id="resource-list" class="resource-list"></ul>
+        </section>
+
+        <footer class="hud-footer">
+          <div class="coord-readout">
+            <span class="hud-label">Cursor [Y, X]</span>
+            <code id="cursor-coords">[1350.0, 1440.0]</code>
+          </div>
+        </footer>
+      </aside>
+
+      <main class="hud-map-stage">
+        <div class="hud-topbar">
+          <button id="toggle-sidebar-btn" class="hud-btn" type="button" aria-expanded="true">
+            Hide Panel
+          </button>
+          <button id="reset-view-btn" class="hud-btn" type="button">
+            Recenter
+          </button>
+          <button id="toggle-zones-btn" class="hud-btn is-active" type="button" aria-pressed="true">
+            Zones: ON
+          </button>
+          <button id="pin-picker-btn" class="hud-btn hud-btn--dev" type="button" hidden aria-pressed="false">
+            Dev: Pin Picker OFF
+          </button>
+        </div>
+
+        <div id="map" class="tactical-map" role="region" aria-label="Interactive Hajin DMZ Map"></div>
+
+        <div id="hud-toast" class="hud-toast" role="status" aria-live="polite" hidden></div>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

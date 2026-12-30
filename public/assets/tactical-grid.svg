@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <pattern id="minorGrid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#1b2631" stroke-width="1"/>
+    </pattern>
+    <pattern id="majorGrid" width="200" height="200" patternUnits="userSpaceOnUse">
+      <rect width="200" height="200" fill="url(#minorGrid)"/>
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="#283847" stroke-width="1.5"/>
+    </pattern>
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="70%" stop-color="#0f1720" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#080c10" stop-opacity="0.25"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="#0b1016"/>
+  <rect width="1000" height="1000" fill="url(#majorGrid)"/>
+  <rect width="1000" height="1000" fill="url(#radarGlow)"/>
+  <!-- Tactical Contour & Sector Rings -->
+  <circle cx="500" cy="500" r="380" fill="none" stroke="#223242" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <circle cx="500" cy="500" r="240" fill="none" stroke="#1e2d3b" stroke-width="1"/>
+  <circle cx="500" cy="500" r="110" fill="none" stroke="#1e2d3b" stroke-width="1"/>
+  <!-- Crosshairs -->
+  <line x1="500" y1="0" x2="500" y2="1000" stroke="#223242" stroke-width="1" stroke-dasharray="4 8"/>
+  <line x1="0" y1="500" x2="1000" y2="500" stroke="#223242" stroke-width="1" stroke-dasharray="4 8"/>
+  <!-- Grid Sector Labels -->
+  <g fill="#465e73" font-family="monospace" font-size="14" letter-spacing="2">
+    <text x="20" y="28">A1</text>
+    <text x="220" y="28">B1</text>
+    <text x="420" y="28">C1</text>
+    <text x="620" y="28">D1</text>
+    <text x="820" y="28">E1</text>
+    <text x="20" y="228">A2</text>
+    <text x="20" y="428">A3</text>
+    <text x="20" y="628">A4</text>
+    <text x="20" y="828">A5</text>
+  </g>
+</svg>
