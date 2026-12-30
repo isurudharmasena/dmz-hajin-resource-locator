@@ -144,14 +144,17 @@ function createPinIcon(item, rarity) {
         : '';
 
   const hasIcon = Boolean(item.icon);
+  const isPortrait =
+    item.category === 'Lieutenant Spawns' ||
+    item.category === 'Enemy Commander Spawns';
   const headContent = hasIcon
-    ? `<img class="pin-img" src="${escapeHtml(item.icon)}" alt="" loading="lazy" decoding="async" />`
+    ? `<img class="pin-img${isPortrait ? ' pin-img--portrait' : ''}" src="${escapeHtml(item.icon)}" alt="" loading="lazy" decoding="async" />`
     : '<span class="pin-core"></span>';
 
   return L.divIcon({
     className: '',
     html: `
-      <div class="pin-wrapper${tierModifier}${hasIcon ? ' pin-wrapper--has-icon' : ''}" style="--pin-color: ${rarity.color}">
+      <div class="pin-wrapper${tierModifier}${hasIcon ? ' pin-wrapper--has-icon' : ''}${isPortrait ? ' pin-wrapper--portrait' : ''}" style="--pin-color: ${rarity.color}">
         <div class="pin-head">
           ${headContent}
         </div>

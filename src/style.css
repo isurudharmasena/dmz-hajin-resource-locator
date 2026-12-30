@@ -599,6 +599,11 @@ body {
   width: 28px;
   height: 28px;
   padding: 3px;
+  overflow: hidden;
+}
+
+.pin-wrapper--portrait .pin-head {
+  padding: 0;
 }
 
 .pin-img {
@@ -607,6 +612,11 @@ body {
   object-fit: contain;
   display: block;
   pointer-events: none;
+}
+
+.pin-img--portrait {
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 .pin-core {
