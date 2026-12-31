@@ -33,6 +33,9 @@ const NO_ZONE_CATEGORIES = new Set([
   'Key Rooms',
   'Squad Spawns',
   'Final Exfils',
+  'Lost Supply Drops',
+  'Irradiated Containers',
+  'Chemical Lockers',
 ]);
 
 const TACTICAL_CATEGORY_COLORS = {
