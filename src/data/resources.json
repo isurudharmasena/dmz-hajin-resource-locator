@@ -13,7 +13,14 @@
     ],
     "radius": 135,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Base 3D Printer Resource — automatically salvaged from chemical & medical containers across Hajin.",
+    "communityClues": "Commercial Refrigerators (~21 avg, 94% chance), Chemical Storage (~20 avg, 83%), Refrigerators (~12, 86%), Medicine Cabinets (~7, 67%), First Aid Kits (~5, 57%). Top key rooms: Fire Station Storage, Hazard Storehouse, Gangbyeon Apt B.",
+    "confidence": {
+      "score": 94,
+      "tier": "Very High",
+      "rationale": "94% drop rate in Commercial Refrigerators & 83% in Chemical Storage at Mirae General Hospital."
+    }
   },
   {
     "id": "res-synthetics",
@@ -29,7 +36,14 @@
     ],
     "radius": 145,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Base 3D Printer Resource — automatically salvaged from luggage, clothing, and commercial containers.",
+    "communityClues": "Luggage (~9 avg, 63% chance), Chemical Storage (~5, 48%), Dressers (~5, 39%), Jackets (~5, 37%), Dead Drops (~5, 31%). Also spawns loose on shelves/tables in NuriGO Mall & Gangbyeon Apt B.",
+    "confidence": {
+      "score": 90,
+      "tier": "Very High",
+      "rationale": "High container density at NuriGO Mall with 63% Luggage & 48% Chemical Storage drop rates."
+    }
   },
   {
     "id": "res-metals",
@@ -45,7 +59,14 @@
     ],
     "radius": 185,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Base 3D Printer Resource — automatically salvaged from toolboxes, industrial lockers, and hardware containers.",
+    "communityClues": "Tool Chests (~15 avg, 87% chance), Tool Boxes (~8, 67%), Industrial Lockers (~6, 58%), Filing Cabinets (~5, 59%). Prime Hajin spawns in Imjin Farmland barns & Hazard Storehouse.",
+    "confidence": {
+      "score": 92,
+      "tier": "Very High",
+      "rationale": "87% drop rate in Tool Chests and 67% in Tool Boxes across Imjin Farmland barns."
+    }
   },
   {
     "id": "res-electronics",
@@ -61,7 +82,14 @@
     ],
     "radius": 135,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Base 3D Printer Resource — automatically salvaged from computers, server blades, and IT bags.",
+    "communityClues": "Computers (~4 avg, 58% chance), Server Blades (~4, 54%), Filing Cabinets (~4, 51%), IT Bags (~3, 41%). Prime Hajin POI: Cheonwang Peak Array servers; top key rooms: Netshin IT Room & Coin Mining Den.",
+    "confidence": {
+      "score": 88,
+      "tier": "Very High",
+      "rationale": "Dense server racks at Cheonwang Peak Array with 54–58% Computer & Server Blade rates."
+    }
   },
   {
     "id": "ing-biomaterials",
@@ -77,7 +105,14 @@
     ],
     "radius": 130,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "Verified: CoD Central & MapGenie Recipes",
+    "inGameHint": "Found in hospitals and in chemical lockers.",
+    "communityClues": "Chemical Storage (~1 in 3), First Aid Kits (~1 in 3), Medicine Cabinets (~1 in 4), Medical Bags & UXO Missiles. Confirmed at Mirae General Hospital, Chang-san Air Base, Oamsik Turtle Island & Tong-il Village. Printable (20 Synthetics + 20 Chemicals).",
+    "confidence": {
+      "score": 84,
+      "tier": "High",
+      "rationale": "~33% drop rate across Chemical Storage & First Aid Kits concentrated inside Mirae Hospital."
+    }
   },
   {
     "id": "ing-control-unit",
@@ -93,7 +128,14 @@
     ],
     "radius": 145,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "Verified: CoD Central & MapGenie Recipes",
+    "inGameHint": "Found in computers and tech bags.",
+    "communityClues": "Server Blades (~1 in 4), Basic Weapons Lockers (~1 in 5), Weapons Lockers (~1 in 6). Community-confirmed in Cheongun Village police station cache and Songdo Pier computers. Printable (20 Electronics + 20 Metals).",
+    "confidence": {
+      "score": 78,
+      "tier": "High",
+      "rationale": "~25% Server Blade & ~20% locker drop rates with confirmed Cheongun Village police spawns."
+    }
   },
   {
     "id": "ing-detonators",
@@ -109,7 +151,14 @@
     ],
     "radius": 175,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "Verified: CoD Central & MapGenie Recipes",
+    "inGameHint": "Found in military and industrial areas.",
+    "communityClues": "Chemical Storage (~1 in 3), Commercial Refrigerators (~1 in 5), Basic Weapons Lockers (~1 in 5), Tool Boxes. Confirmed at Chang-san Air Base & Cheongun Outskirts. Printable (20 Electronics + 20 Chemicals).",
+    "confidence": {
+      "score": 80,
+      "tier": "High",
+      "rationale": "~33% Chemical Storage & ~20% locker drop rates across Chang-san Air Base military zone."
+    }
   },
   {
     "id": "ing-electronic-sensors",
@@ -125,7 +174,14 @@
     ],
     "radius": 140,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "Verified: CoD Central & MapGenie Recipes",
+    "inGameHint": "Found in tech bags and commercial areas.",
+    "communityClues": "Server Blades (~1 in 3), Computers (~1 in 5), IT Bags (~1 in 7). Confirmed in IT Bags/Computers at Wolves Stadium, Chang-san Air Base Bunker, Space Ease Admin Office, Heavenly Luck Casino & Imjin Farmland. Printable (20 Synthetics + 20 Electronics).",
+    "confidence": {
+      "score": 81,
+      "tier": "High",
+      "rationale": "~33% Server Blade & ~20% Computer rates with multiple confirmed Wolves Stadium & Bunker spots."
+    }
   },
   {
     "id": "ing-reactive-metals",
@@ -141,7 +197,14 @@
     ],
     "radius": 165,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "Verified: CoD Central & MapGenie Recipes",
+    "inGameHint": "Found in industrial areas and toolboxes.",
+    "communityClues": "Chemical Storage (~1 in 2), Weapons Lockers (~1 in 3), Tool Chests (~1 in 4), Military Lockers. Strongly confirmed throughout Chang-san Air Base hangars & industrial bays. Printable (20 Chemicals + 20 Metals).",
+    "confidence": {
+      "score": 86,
+      "tier": "Very High",
+      "rationale": "~50% Chemical Storage & ~33% Weapons Locker odds at Chang-san Air Base."
+    }
   },
   {
     "id": "ing-regional-combat-notes",
@@ -157,7 +220,14 @@
     ],
     "radius": 95,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "No in-game location hint listed (classified high-value combat intel).",
+    "communityClues": "Safes (~3 in 5 / 60%), Supply Crates (~1 in 4), Supply Drops (~1 in 5), Care Packages (~1 in 5), Basic Weapons Lockers (~1 in 8). Confirmed loose at Admin Complex No. 2, Compound Bravo safes, Deadtown Signal Breaker op & SK Border cash registers. Not printable.",
+    "confidence": {
+      "score": 74,
+      "tier": "High",
+      "rationale": "~60% Safe drop rate plus confirmed loose intel spawn at Admin Complex No. 2."
+    }
   },
   {
     "id": "ing-rigid-synthetics",
@@ -173,7 +243,14 @@
     ],
     "radius": 175,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "Verified: CoD Central & MapGenie Recipes",
+    "inGameHint": "Found in residential areas and civilian dufflebags.",
+    "communityClues": "Filing Cabinets (~1 in 4), Luggage (~1 in 5), Dressers (~1 in 5), Hidden Caches. Confirmed across Imjin Farmland homes and NuriGO Mall residential/luggage spots. Printable (20 Synthetics + 20 Metals).",
+    "confidence": {
+      "score": 80,
+      "tier": "High",
+      "rationale": "~20–25% container odds across high-density residential buildings in Imjin Farmland."
+    }
   },
   {
     "id": "ing-binding-catalyst",
@@ -189,7 +266,14 @@
     ],
     "radius": 125,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in Mirae General Hospital and medical tents.",
+    "communityClues": "First Aid Kits (~1 in 11), Medicine Cabinets (~1 in 14), Chemical Storage (~1 in 16). Confirmed at Mirae General Hospital, Tong-il Village, Chang-san Air Base Bunker first aid kit & Namjin Riverside.",
+    "confidence": {
+      "score": 66,
+      "tier": "Medium",
+      "rationale": "Matches primary in-game POI hint; ~9% per First Aid Kit with high container count inside Mirae Hospital."
+    }
   },
   {
     "id": "ing-cpu",
@@ -205,7 +289,14 @@
     ],
     "radius": 120,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Netshin Tech Complex server rooms, Cheonwang Peak Array server rooms, and Deadtown hillside facade buildings.",
+    "communityClues": "Computers (~1 in 3), Gaming Computers (~1 in 3), Server Blades (~1 in 3). Confirmed at Cheonwang Peak Array servers, Mirae Hospital PC cache, Cheongun police cache & Compound Charlie.",
+    "confidence": {
+      "score": 82,
+      "tier": "High",
+      "rationale": "~33% drop rate in Computers & Server Blades inside Cheonwang Peak Array server rooms."
+    }
   },
   {
     "id": "ing-high-tenacity-fibers",
@@ -221,7 +312,14 @@
     ],
     "radius": 150,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Chang-san Air Base armory, barracks, and the Songdo Wharf La Grande Vie rooftop.",
+    "communityClues": "Weapons Lockers (~1 in 8), Lockers (~1 in 17), Basic Weapons Lockers (~1 in 18). Best farmed at Songdo Wharf La Grande Vie rooftop & Chang-san Air Base armory/barracks.",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Matches primary in-game POI hint; ~12.5% drop rate in Weapons Lockers."
+    }
   },
   {
     "id": "ing-nitro-compounds",
@@ -237,7 +335,14 @@
     ],
     "radius": 135,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the NuriGO Mall DRC lab, the Citadel Prison Yard chemical buildings, and Imjin Farmland storage tents.",
+    "communityClues": "Chemical Storage (~1 in 13), Hidden Caches (~1 in 18), Basic Weapons Lockers (~1 in 27). Confirmed in Chemical Storage inside NuriGO Mall DRC lab.",
+    "confidence": {
+      "score": 60,
+      "tier": "Medium",
+      "rationale": "Confirmed in NuriGO Mall DRC lab Chemical Storage (~8% per locker)."
+    }
   },
   {
     "id": "ing-nylon-cloth",
@@ -253,7 +358,14 @@
     ],
     "radius": 130,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Citadel main building wings, the Deadtown underground holding area, and the Heavenly Luck Casino's Mujin Nightclub.",
+    "communityClues": "Dressers (~1 in 16), Duffels (~1 in 30), Luggage (~1 in 39). Also confirmed in Duffels at Imjin Farmland; check Mujin Nightclub inside Heavenly Luck Casino.",
+    "confidence": {
+      "score": 56,
+      "tier": "Medium",
+      "rationale": "Matches primary in-game POI hint; ~6% in Dressers & ~3% in Duffels."
+    }
   },
   {
     "id": "ing-printed-circuit-board",
@@ -269,7 +381,14 @@
     ],
     "radius": 155,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Haneul Nuclear Reactor and electrical substations.",
+    "communityClues": "Gaming Computers (~1 in 5), Chemical Storage (~1 in 11), Server Blades (~1 in 12). Also spawns loose on shelves in Chang-san Air Base Bunker and X01 Tech Lab.",
+    "confidence": {
+      "score": 71,
+      "tier": "High",
+      "rationale": "Primary in-game POI with ~20% Gaming Computer & ~9% Chemical Storage/Server Blade rates."
+    }
   },
   {
     "id": "ing-stock-rod",
@@ -285,7 +404,14 @@
     ],
     "radius": 120,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Imjin Farmland rice mill, Hajin City construction zone, and Namjjog Station.",
+    "communityClues": "Tool Chests (~1 in 27), Industrial Lockers (~1 in 38), Tool Boxes (~1 in 44). Confirmed at Imjin Farmland Rice Mill and Compound Alpha.",
+    "confidence": {
+      "score": 48,
+      "tier": "Low",
+      "rationale": "Confirmed at Imjin Rice Mill, but low per-container odds (~3.7% Tool Chests) require sweeping multiple containers."
+    }
   },
   {
     "id": "ing-structural-alloy",
@@ -301,7 +427,14 @@
     ],
     "radius": 155,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Chang-san Air Base hangar, repair bay, and Bubun Yard.",
+    "communityClues": "Weapons Lockers (~1 in 10), Tool Chests (~1 in 31), Hidden Caches (~1 in 37). Focus on Chang-san Air Base hangar & repair bay lockers.",
+    "confidence": {
+      "score": 63,
+      "tier": "Medium",
+      "rationale": "Primary in-game POI with ~10% Weapons Locker drop rate in Air Base hangars."
+    }
   },
   {
     "id": "ing-alloyed-plating",
@@ -317,7 +450,14 @@
     ],
     "radius": 150,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Chang-san Air Base hangar, repair bay, and Bubun Yard.",
+    "communityClues": "Tool Chests (~1 in 74), Industrial Lockers (~1 in 114), Tool Boxes (~1 in 147). Very rare as world loot—community recommends printing via Epic Ingredient Printing (100 Metals + 3 Structural Alloy).",
+    "confidence": {
+      "score": 31,
+      "tier": "Low",
+      "rationale": "Correct primary POI, but Epic container odds are scarce (~1.4% Tool Chests); printing is much more reliable."
+    }
   },
   {
     "id": "ing-ballistic-fabric",
@@ -333,7 +473,14 @@
     ],
     "radius": 140,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Chang-san Air Base armory, barracks, and the Songdo Wharf La Grande Vie rooftop.",
+    "communityClues": "Weapons Lockers (~1 in 10), Basic Weapons Lockers (~1 in 33), Hidden Caches (~1 in 37). Unusually reliable Epic drop in Weapons Lockers; also printable (100 Synthetics + 3 High-Tenacity Fibers).",
+    "confidence": {
+      "score": 62,
+      "tier": "Medium",
+      "rationale": "Strongest Epic container odds (~10% Weapons Lockers) at hinted Songdo Wharf & Air Base spots."
+    }
   },
   {
     "id": "ing-comms-module",
@@ -349,7 +496,14 @@
     ],
     "radius": 155,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Netshin Tech Complex server rooms, Cheonwang Peak Array server rooms, and Deadtown hillside facade buildings.",
+    "communityClues": "Gaming Computers (~1 in 44), Server Blades (~1 in 66), IT Bags (~1 in 89). Sweep Deadtown hillside buildings & Netshin/Cheonwang servers, or print (100 Electronics + 3 CPU).",
+    "confidence": {
+      "score": 39,
+      "tier": "Low",
+      "rationale": "Matches primary in-game POI, but Epic world odds are ~1.5–2.3% per server/PC."
+    }
   },
   {
     "id": "ing-nylon-laminate",
@@ -365,7 +519,14 @@
     ],
     "radius": 140,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Citadel main building wings, the Deadtown underground holding area, and the Heavenly Luck Casino's Mujin Nightclub.",
+    "communityClues": "Dressers (~1 in 40), Luggage (~1 in 98), Weapons Lockers (~1 in 112). Sweep The Citadel wings or print (100 Synthetics + 3 Nylon Cloth).",
+    "confidence": {
+      "score": 40,
+      "tier": "Low",
+      "rationale": "Matches primary in-game POI, with ~2.5% Dresser drop odds; printing is faster for bulk needs."
+    }
   },
   {
     "id": "ing-power-regulator",
@@ -381,7 +542,14 @@
     ],
     "radius": 150,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the Haneul Nuclear Reactor and electrical substations.",
+    "communityClues": "Gaming Computers (~1 in 22), Chemical Storage (~1 in 23), Server Blades (~1 in 39). Also found in X01 Tech Lab, or printable (100 Electronics + 3 Printed Circuit Board).",
+    "confidence": {
+      "score": 51,
+      "tier": "Medium",
+      "rationale": "Matches primary in-game POI with decent Epic odds (~4.5% in Gaming PCs & Chemical Storage)."
+    }
   },
   {
     "id": "ing-stabilized-reagents",
@@ -397,7 +565,14 @@
     ],
     "radius": 125,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in Mirae General Hospital and medical tents.",
+    "communityClues": "Chemical Storage (~1 in 30), Commercial Refrigerators (~1 in 52), Medical Bags (~1 in 55). Sweep Mirae Hospital chemical lockers or print (100 Chemicals + 3 Binding Catalyst).",
+    "confidence": {
+      "score": 45,
+      "tier": "Low",
+      "rationale": "Matches primary in-game POI, with ~3.3% Chemical Storage drop rate."
+    }
   },
   {
     "id": "ing-turned-components",
@@ -413,7 +588,14 @@
     ],
     "radius": 150,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "Verified: CoD Central & MapGenie Recipes",
+    "inGameHint": "Found primarily in the Imjin Farmland rice mill, Hajin City construction zone, and Namjjog Station.",
+    "communityClues": "Tool Chests (~1 in 53), Industrial Lockers (~1 in 57), Tool Boxes (~1 in 88). Confirmed in NK Wilderness Industrial Locker & Hajin City Construction Zone Special Delivery Hidden Cache. Printable (100 Metals + 3 Stock Rod).",
+    "confidence": {
+      "score": 36,
+      "tier": "Low",
+      "rationale": "Matches primary construction/mill POIs, but Epic container odds are ~1.8–1.9%."
+    }
   },
   {
     "id": "ing-volatile-explosives",
@@ -429,7 +611,14 @@
     ],
     "radius": 135,
     "zoneType": "poi",
-    "source": "CoD Central Ingredient Locations Guide"
+    "source": "CoD Central Ingredient Locations Guide",
+    "inGameHint": "Found primarily in the NuriGO Mall DRC lab, the Citadel Prison Yard chemical buildings, and Imjin Farmland storage tents.",
+    "communityClues": "Extremely scarce in containers: Server Blades (~1 in 196), Care Packages (~1 in 222), First Aid Kits (~1 in 526). Confirmed in Oamsik Turtle Island Dead Man's Cache op. Strong community consensus: print via Epic Ingredient Printing (100 Chemicals + 3 Nitro Compounds).",
+    "confidence": {
+      "score": 16,
+      "tier": "Very Low",
+      "rationale": "World drop odds are <0.5% per container; printing with Nitro Compounds is overwhelmingly more reliable."
+    }
   },
   {
     "id": "ing-experimental-compounds",
@@ -445,7 +634,14 @@
     ],
     "radius": 250,
     "zoneType": "patrol",
-    "source": "CoD Central & PlayerAuctions Commander Guides"
+    "source": "CoD Central & PlayerAuctions Commander Guides",
+    "inGameHint": "Found occasionally on commanders.",
+    "communityClues": "Never spawns in normal containers. Dropped by Tank (~8/15 kills), Deathstalker (~5/17 wrecks), and Colossus (~2/7 kills) Commanders patrolling Hajin (highest boss traffic around The Grid).",
+    "confidence": {
+      "score": 46,
+      "tier": "Low",
+      "rationale": "Roaming boss-only drop (~29–53% per commander kill) with no fixed container spawn."
+    }
   },
   {
     "id": "ing-military-composites",
@@ -461,7 +657,14 @@
     ],
     "radius": 175,
     "zoneType": "patrol",
-    "source": "CoD Central & ShowGamer Boss Guide"
+    "source": "CoD Central & ShowGamer Boss Guide",
+    "inGameHint": "Found on colossus.",
+    "communityClues": "Dropped exclusively by Commander Colossus (~5/7 kills, ~71%). Guaranteed Colossus spawn behind Iron Citadel armory door in Chang-san Air Base Bunker during Operation Iron Citadel; also sighted at The Citadel, Cheongun, Songdo & Haneul.",
+    "confidence": {
+      "score": 72,
+      "tier": "High",
+      "rationale": "~71% drop rate on Colossus kills (5/7 verified), with The Citadel & Air Base Bunker as top strongpoints."
+    }
   },
   {
     "id": "ing-nano-structured-alloy",
@@ -477,7 +680,14 @@
     ],
     "radius": 240,
     "zoneType": "patrol",
-    "source": "CoD Central & ShowGamer Boss Guide"
+    "source": "CoD Central & ShowGamer Boss Guide",
+    "inGameHint": "Found on tanks.",
+    "communityClues": "Dropped exclusively by Battle Tank Commanders (~8/15 wrecks, ~53%) across 3 wreck containers (Hatch, Engine, Turret). 1–5 tanks roam Hajin road loops (NuriGO Mall, City Hall/DBN, Rice Mill, Casino).",
+    "confidence": {
+      "score": 58,
+      "tier": "Medium",
+      "rationale": "~53% drop rate on Tank kills (8/15 verified), though Tank spawns roam road loops rather than a single spot."
+    }
   },
   {
     "id": "ing-prototype-rf-module",
@@ -493,13 +703,19 @@
     ],
     "radius": 265,
     "zoneType": "patrol",
-    "source": "CoD Central & Commander Patrol Guides"
+    "source": "CoD Central & Commander Patrol Guides",
+    "inGameHint": "Found on deathstalkers.",
+    "communityClues": "Dropped exclusively by Deathstalker helicopter Commanders (~8/17 wrecks, ~47%) across 3 Helicopter Piece containers. Highest concentration over The Grid; respawns every 7–8 min after takedown.",
+    "confidence": {
+      "score": 61,
+      "tier": "Medium",
+      "rationale": "~47% drop rate on Deathstalker wrecks (8/17 verified) with heavy patrol concentration over The Grid."
+    }
   },
   {
     "id": "map-safe-47",
     "name": "Safe: Mujin Pass, East",
     "category": "Safes",
-    "rarity": "Rare",
     "poi": "Mujin Pass (F6)",
     "notes": "Wooden room with tools on the wall on the east side of the pass. Not present every match; triggers the Crack Safe side op when active.",
     "coords": [
@@ -508,13 +724,19 @@
     ],
     "radius": 50,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (#map-safe-47)"
+    "source": "Verified: CoD Central (#map-safe-47) & dmzmap.net",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Independently verified on CoD Central & dmzmap.net; dynamic Crack Safe side-op activates in some matches."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "changsan-safe-01",
     "name": "Air Base Hangar Safe",
     "category": "Safes",
-    "rarity": "Epic",
     "poi": "Chang-san Air Base",
     "notes": "Guaranteed safe spawn inside the Chang-san Air Base hangar (B5). Watch runway sightlines before drilling.",
     "coords": [
@@ -523,13 +745,19 @@
     ],
     "radius": 55,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Independently verified fixed safe spawn on both CoD Central & dmzmap.net."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "cheongun-safe-01",
     "name": "Casino Counting Room Safe",
     "category": "Safes",
-    "rarity": "Ultra",
     "poi": "Cheongun Village / Heavenly Luck Casino",
     "notes": "Locked room safe inside the Heavenly Luck Casino counting room (F4). Heavy armored AI patrol the stairwell.",
     "coords": [
@@ -538,13 +766,19 @@
     ],
     "radius": 55,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Independently verified fixed safe spawn on both CoD Central & dmzmap.net."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "songdo-safe-02",
     "name": "Bank of Songdo Wharf Vault",
     "category": "Safes",
-    "rarity": "Ultra",
     "poi": "Songdo Wharf",
     "notes": "Locked bank safe on the north side of Songdo Wharf (I7). High-tier contraband and cash stacks.",
     "coords": [
@@ -553,13 +787,19 @@
     ],
     "radius": 55,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Independently verified fixed safe spawn on both CoD Central & dmzmap.net."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "haneul-irrad-01",
     "name": "Cooling Tower Containment Pod",
     "category": "Irradiated Containers",
-    "rarity": "Ultra",
     "poi": "Haneul Nuclear Reactor",
     "notes": "Upper catwalk inside Haneul Nuclear Reactor (I4). High radiation zone—bring a durable gas mask or radiation blockers.",
     "coords": [
@@ -568,13 +808,19 @@
     ],
     "radius": 95,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map"
+    "source": "CoD Central Interactive Hajin Map",
+    "confidence": {
+      "score": 78,
+      "tier": "High",
+      "rationale": "Verified Hajin POI container location on CoD Central map."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "imjin-chem-02",
     "name": "Rice Mill Bunker Chem-Locker",
     "category": "Chemical Lockers",
-    "rarity": "Uncommon",
     "poi": "Imjin Farmland (Rice Mill)",
     "notes": "Locked Mill Bunker beneath the Rice Mill stronghold south of Imjin Farmland (D8). Spawns industrial fertilizer and acid vials.",
     "coords": [
@@ -583,13 +829,19 @@
     ],
     "radius": 55,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map"
+    "source": "CoD Central Interactive Hajin Map",
+    "confidence": {
+      "score": 78,
+      "tier": "High",
+      "rationale": "Verified Hajin POI container location on CoD Central map."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "cheonwang-manual-01",
     "name": "Cheonwang Peak Server Dossier",
     "category": "Weapon Manuals",
-    "rarity": "Legendary",
     "poi": "Cheonwang Peak Array",
     "notes": "Server room beside the guaranteed Cheonwang Peak server safe (F6). Drops high-tier suppressor and optics schematic manuals.",
     "coords": [
@@ -598,13 +850,19 @@
     ],
     "radius": 60,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map"
+    "source": "CoD Central Interactive Hajin Map",
+    "confidence": {
+      "score": 78,
+      "tier": "High",
+      "rationale": "Verified Hajin POI container location on CoD Central map."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "drop-b6",
     "name": "Lost Supply Drop (B6)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Chang-san Air Base South (B6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "Rock outcrop south of Chang-san Air Base, northwest of Deadtown. Look for red smoke and an orange parachute; triggers Secure Lost Supply Drop (,000 + 150 XP).",
@@ -614,13 +872,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 72,
+      "tier": "High",
+      "rationale": "Independently verified on both CoD Central & dmzmap.net; active drops rotate each match (watch for red smoke)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "drop-c7",
     "name": "Lost Supply Drop (C7)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Hajin River Bridge (C7)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "Under the blue Hajin River bridge by the second pillar. Look for red smoke and an orange parachute; some drops must be cut down first.",
@@ -630,13 +894,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 72,
+      "tier": "High",
+      "rationale": "Independently verified on both CoD Central & dmzmap.net; active drops rotate each match (watch for red smoke)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "drop-d4",
     "name": "Lost Supply Drop (D4)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Cheongun Village West (D4)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "Edge of Cheongun Village, east of the river (from Orders page 10 map). Look for red smoke and an orange parachute.",
@@ -646,13 +916,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)",
+    "confidence": {
+      "score": 42,
+      "tier": "Low",
+      "rationale": "From Orders page 10 map; not yet re-verified in a live match run."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "drop-e4",
     "name": "Lost Supply Drop (E4)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Cheongun Outskirts (E4)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "Cheongun Outskirts, hanging in the dead tree by the burnt-out tank. Cut down the chute to secure the drop.",
@@ -662,13 +938,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 72,
+      "tier": "High",
+      "rationale": "Independently verified on both CoD Central & dmzmap.net; active drops rotate each match (watch for red smoke)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "drop-e7",
     "name": "Lost Supply Drop (E7)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Daesong Ridge Road (E7)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "Road between Cheonwang Peak Array and Daesong Ridge, by the farmhouses. Look for red smoke and an orange parachute.",
@@ -678,13 +960,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 72,
+      "tier": "High",
+      "rationale": "Independently verified on both CoD Central & dmzmap.net; active drops rotate each match (watch for red smoke)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "drop-e8",
     "name": "Lost Supply Drop (E8)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Imjin Farmland East (E8)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "Forest road between the two bridge ends east of the Imjin Farmland compound. Look for red smoke and an orange parachute.",
@@ -694,13 +982,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 72,
+      "tier": "High",
+      "rationale": "Independently verified on both CoD Central & dmzmap.net; active drops rotate each match (watch for red smoke)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "drop-f4",
     "name": "Lost Supply Drop (F4)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Cheongun Village / Casino NW (F4)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "Street northwest of the Heavenly Luck Casino block in Cheongun Village. Look for red smoke and an orange parachute.",
@@ -710,13 +1004,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)",
+    "confidence": {
+      "score": 58,
+      "tier": "Medium",
+      "rationale": "Verified fixed drop spot on CoD Central map; active drops rotate each match (watch for red smoke)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "drop-f5",
     "name": "Lost Supply Drop (F5)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Mirae General Hospital (F5)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "Mirae General Hospital—the supply crate falls through the glass roof directly into the waiting room.",
@@ -726,13 +1026,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 72,
+      "tier": "High",
+      "rationale": "Independently verified on both CoD Central & dmzmap.net; active drops rotate each match (watch for red smoke)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "drop-f6",
     "name": "Lost Supply Drop (F6)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Mujin Pass (F6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "Mujin Pass, between the gas station and Cheonwang Peak Array. Look for red smoke and an orange parachute.",
@@ -742,13 +1048,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 72,
+      "tier": "High",
+      "rationale": "Independently verified on both CoD Central & dmzmap.net; active drops rotate each match (watch for red smoke)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "drop-h5",
     "name": "Lost Supply Drop (H5)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Compound Delta Woods (H5)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "In the woods at the southwest corner of Compound Delta. Look for red smoke and an orange parachute.",
@@ -758,13 +1070,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 72,
+      "tier": "High",
+      "rationale": "Independently verified on both CoD Central & dmzmap.net; active drops rotate each match (watch for red smoke)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "drop-i6",
     "name": "Lost Supply Drop (I6)",
     "category": "Lost Supply Drops",
-    "rarity": "Epic",
     "poi": "Oamsik Turtle Islands (I6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/game/drop.webp",
     "notes": "Oamsik Turtle Islands, off the Haneul Nuclear Reactor peninsula. Look for red smoke and an orange parachute.",
@@ -774,13 +1092,19 @@
     ],
     "radius": 65,
     "zoneType": "exact",
-    "source": "CoD Central Interactive Hajin Map (Lost Supply Drops)"
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 72,
+      "tier": "High",
+      "rationale": "Independently verified on both CoD Central & dmzmap.net; active drops rotate each match (watch for red smoke)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-warden-b3",
     "name": "The Warden — The Citadel",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "14th Political Prison (B3)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-warden.webp",
     "notes": "Lieutenant spawn 1 of 3. Inside The Citadel dark hall with containers and a gantry. Carries an SMG and riot shield.",
@@ -790,13 +1114,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-warden-c3",
     "name": "The Warden — Mess Hall",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "14th Political Prison (C3)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-warden.webp",
     "notes": "Lieutenant spawn 2 of 3. Patrols the Mess Hall block on the east side of 14th Political Prison. Carries an SMG and riot shield.",
@@ -806,13 +1136,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-warden-b4",
     "name": "The Warden — Container Yard",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "14th Political Prison South (B4)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-warden.webp",
     "notes": "Lieutenant spawn 3 of 3. South container yard outside 14th Political Prison. Carries an SMG and riot shield.",
@@ -822,13 +1158,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-bale-b7",
     "name": "Bale — Re-Education Center",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Deadtown (B7)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-bale.webp",
     "notes": "Lieutenant spawn 1 of 2. Fortified Re-Education Center stronghold in Deadtown.",
@@ -838,13 +1180,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-bale-b6",
     "name": "Bale — Air Base Bunker",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Chang-san Air Base (B6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-bale.webp",
     "notes": "Lieutenant spawn 2 of 2. Underground Air Base Bunker south of Chang-san Air Base.",
@@ -854,13 +1202,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-jintae-f4",
     "name": "Jin-Tae — Heavenly Luck Casino",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Cheongun Village / Casino (F4)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-jin-tae.webp",
     "notes": "Fixed Lieutenant spawn inside the Heavenly Luck Casino stronghold in Cheongun Village.",
@@ -870,13 +1224,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 90,
+      "tier": "Very High",
+      "rationale": "Verified single fixed spawn point for this Lieutenant on CoD Central Hajin map."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "lt-doctor-f5-in",
     "name": "The Doctor — Floor 1 Inside",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Mirae General Hospital (F5)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-doctor.webp",
     "notes": "Lieutenant spawn 1 of 2. Ground floor interior of Mirae General Hospital.",
@@ -886,13 +1246,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-doctor-f5-out",
     "name": "The Doctor — Parking Lot",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Mirae General Hospital (F5)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-doctor.webp",
     "notes": "Lieutenant spawn 2 of 2. Exterior parking lot on the northwest side of Mirae General Hospital.",
@@ -902,13 +1268,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-chemist-h4",
     "name": "The Chemist — Red Zone Edge",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Haneul Nuclear Reactor West (H4)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-chemist.webp",
     "notes": "Fixed Lieutenant spawn along the western edge of the Haneul Nuclear Reactor radiation zone. Bring a durable gas mask.",
@@ -918,13 +1290,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 90,
+      "tier": "Very High",
+      "rationale": "Verified single fixed spawn point for this Lieutenant on CoD Central Hajin map."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "lt-iskra-f6",
     "name": "Iskra — Main Building Staircase",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Cheonwang Peak Array (F6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-iskra.webp",
     "notes": "Fixed Lieutenant spawn on the main building staircase inside Cheonwang Peak Array stronghold.",
@@ -934,13 +1312,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 90,
+      "tier": "Very High",
+      "rationale": "Verified single fixed spawn point for this Lieutenant on CoD Central Hajin map."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "lt-gorani-f7",
     "name": "Gorani — Pavilion Camp",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Wolves Stadium North (F7)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-gorani.webp",
     "notes": "Lieutenant spawn 1 of 3. Pavilion camp between Cheonwang Peak Array and Wolves Stadium.",
@@ -950,13 +1334,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-gorani-e5",
     "name": "Gorani — Mujin Pass Camp",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Mujin Pass West (E5)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-gorani.webp",
     "notes": "Lieutenant spawn 2 of 3. Woodland camp west of Mujin Pass.",
@@ -966,13 +1356,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-gorani-e6",
     "name": "Gorani — Imjin Suburb Woods",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Imjin Suburb (E6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-gorani.webp",
     "notes": "Lieutenant spawn 3 of 3. Forested ridge in Imjin Suburb west of Cheonwang Peak Array.",
@@ -982,13 +1378,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-jangui-g6",
     "name": "Jang-ui — 15th Floor",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "The Grid (G6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-jang-ui.webp",
     "notes": "Fixed Lieutenant spawn on the 15th floor highrise inside The Grid.",
@@ -998,13 +1400,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 90,
+      "tier": "Very High",
+      "rationale": "Verified single fixed spawn point for this Lieutenant on CoD Central Hajin map."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "lt-roze-g6",
     "name": "Roze — Highrise Roof",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "The Grid (G6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-roze.webp",
     "notes": "Fixed Lieutenant spawn on the Highrise Armory rooftop in The Grid (Netshin Tech Complex).",
@@ -1014,13 +1422,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 90,
+      "tier": "Very High",
+      "rationale": "Verified single fixed spawn point for this Lieutenant on CoD Central Hajin map."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "lt-scavenger-g7",
     "name": "The Scavenger — Hajin River Heights",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Hajin River Heights (G7)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-scavenger.webp",
     "notes": "Lieutenant spawn 1 of 4. Appears in Hajin River Heights around fallen operator gear.",
@@ -1030,13 +1444,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-scavenger-h5",
     "name": "The Scavenger — Expressway No. 1",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Expressway No. 1 (H5)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-scavenger.webp",
     "notes": "Lieutenant spawn 2 of 4. Along Expressway No. 1 north of NuriGO Mall.",
@@ -1046,13 +1466,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-scavenger-d3",
     "name": "The Scavenger — Tong-il Village",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Tong-il Village (D3)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-scavenger.webp",
     "notes": "Lieutenant spawn 3 of 4. Northern Tong-il Village residential zone.",
@@ -1062,13 +1488,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "lt-scavenger-b7",
     "name": "The Scavenger — Deadtown",
     "category": "Lieutenant Spawns",
-    "rarity": "Legendary",
     "poi": "Deadtown (B7)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/map/lt-scavenger.webp",
     "notes": "Lieutenant spawn 4 of 4. Deadtown urban blocks northeast of Re-Education Center.",
@@ -1078,13 +1510,19 @@
     ],
     "radius": 90,
     "zoneType": "poi",
-    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)"
+    "source": "CoD Central Interactive Hajin Map (Lieutenant Spawns)",
+    "confidence": {
+      "score": 64,
+      "tier": "Medium",
+      "rationale": "Verified spawn point, shared across 2–4 possible rotation locations for this Lieutenant."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-colossus-b6",
     "name": "Colossus — Air Base Bunker",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "Chang-san Air Base Bunker (B6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/colossus.webp",
     "notes": "Guaranteed spawn behind the Iron Citadel armory door during Operation Iron Citadel; also sighted at Entrance Garage & Admin Complex No. 2. Drops Military Composites (5/7 kills) & Experimental Compounds ( Boss Board).",
@@ -1094,13 +1532,19 @@
     ],
     "radius": 170,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 90,
+      "tier": "Very High",
+      "rationale": "Guaranteed Colossus spawn behind Iron Citadel armory door during Operation Iron Citadel."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
   },
   {
     "id": "cmd-colossus-b3",
     "name": "Colossus — The Citadel",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "14th Political Prison (B3)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/colossus.webp",
     "notes": "Verified Colossus strongpoint sighting in the Armory Yard & East Wing of The Citadel. Solo tip: use head-glitches or 6-7 Thermites. Drops Military Composites & Experimental Compounds.",
@@ -1110,13 +1554,19 @@
     ],
     "radius": 175,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-colossus-b7",
     "name": "Colossus — Re-Education Center",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "Deadtown (B7)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/colossus.webp",
     "notes": "Verified Colossus sighting around the Re-Education Center government building in Deadtown (often right after Ignition Point Dynamic Op). Drops Military Composites.",
@@ -1126,13 +1576,19 @@
     ],
     "radius": 165,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-colossus-f4",
     "name": "Colossus — Cheongun Village",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "Cheongun Village (F4)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/colossus.webp",
     "notes": "Verified Colossus sighting at the Cheongun Village sports ground / running track and nearby bridge. Drops Military Composites & Experimental Compounds.",
@@ -1142,13 +1598,19 @@
     ],
     "radius": 170,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-colossus-i7",
     "name": "Colossus — Songdo Wharf",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "Songdo Wharf (I7)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/colossus.webp",
     "notes": "Verified Colossus sighting by the shops along Songdo Wharf. Drops Military Composites & Experimental Compounds.",
@@ -1158,13 +1620,19 @@
     ],
     "radius": 165,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-colossus-i4",
     "name": "Colossus — Haneul Nuclear Reactor",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "Haneul Nuclear Reactor (I4)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/colossus.webp",
     "notes": "Verified Colossus sighting on the east side of Haneul Nuclear Reactor (also spawns at the end of Operation Fallen Ember). Drops Military Composites.",
@@ -1174,13 +1642,19 @@
     ],
     "radius": 175,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-deathstalker-g6",
     "name": "Deathstalker — The Grid Airspace",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "The Grid (G6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/deathstalker.webp",
     "notes": "Highest-concentration Deathstalker helicopter patrol zone (Netshin Tech Complex, DBN HQ, Hanex Bank, City Hall). 1 RPG-8 rocket destroys it; respawns ~7-8 min after takedown. Drops Prototype RF Module (8/17) & Experimental Compounds.",
@@ -1190,13 +1664,19 @@
     ],
     "radius": 235,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-deathstalker-h7",
     "name": "Deathstalker — Construction Zone",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "Construction Zone South (H7)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/deathstalker.webp",
     "notes": "Verified Deathstalker hover zone south of The Grid, just north of the canal. Wreck drops 3 Helicopter Piece containers with Prototype RF Module.",
@@ -1206,13 +1686,19 @@
     ],
     "radius": 210,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-deathstalker-h6",
     "name": "Deathstalker — NuriGO East",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "NuriGO Mall East (H6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/deathstalker.webp",
     "notes": "Verified Deathstalker flight corridor east of NuriGO Mall (also triggered after Operation Shopping Hacks). Shoot rotor for yellow weakspot hits or use RPG-8.",
@@ -1222,13 +1708,19 @@
     ],
     "radius": 210,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-deathstalker-f4",
     "name": "Deathstalker — Cheongun Village",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "Cheongun Village Airspace (F4)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/deathstalker.webp",
     "notes": "Verified Deathstalker patrol over central Cheongun Village. Watch wreck crash trajectory to loot all 3 Helicopter Piece containers.",
@@ -1238,13 +1730,19 @@
     ],
     "radius": 210,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-tank-h6",
     "name": "Tank — NuriGO Mall / City Hall Road",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "NuriGO Mall South (H6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/tank.webp",
     "notes": "Verified Battle Tank road loop south of NuriGO Mall by City Hall & north police station road. 1 Impact Warhead kills it, or use DDoS + 6-9 JOKR hits. Drops Nano-Structured Alloy (8/15) & Experimental Compounds.",
@@ -1254,13 +1752,19 @@
     ],
     "radius": 215,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-tank-g6",
     "name": "Tank — City Hall / DBN Road",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "NuriGO West / The Grid (G6)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/tank.webp",
     "notes": "Verified Battle Tank patrol on the road between City Hall, DBN Headquarters, and NuriGO West. Wreck drops 3 containers (Hatch, Engine, Turret) with Nano-Structured Alloy.",
@@ -1270,13 +1774,19 @@
     ],
     "radius": 210,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-tank-d8",
     "name": "Tank — Rice Mill Road",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "Imjin Farmland / Rice Mill (D8)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/tank.webp",
     "notes": "Verified Battle Tank patrol driving west along the road past the Imjin Farmland Rice Mill. Drops Nano-Structured Alloy & Experimental Compounds.",
@@ -1286,13 +1796,19 @@
     ],
     "radius": 215,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
   },
   {
     "id": "cmd-tank-f4",
     "name": "Tank — Heavenly Luck Casino Road",
     "category": "Enemy Commander Spawns",
-    "rarity": "Ultra",
     "poi": "Cheongun Village / Casino (F4)",
     "icon": "https://codcentral.net/assets/library/mw4/dmz/bosses/tank.webp",
     "notes": "Verified Battle Tank sighting on the main road in front of Heavenly Luck Casino in Cheongun Village. Drops Nano-Structured Alloy.",
@@ -1302,6 +1818,1997 @@
     ],
     "radius": 200,
     "zoneType": "patrol",
-    "source": "CoD Central Boss Board & Commander Guides"
+    "source": "CoD Central Boss Board & Commander Guides",
+    "confidence": {
+      "score": 54,
+      "tier": "Medium",
+      "rationale": "Verified community sighting/patrol zone; Commanders roam dynamically across Hajin."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-01",
+    "name": "Spawn 1: Jayon Warehouses",
+    "category": "Squad Spawns",
+    "poi": "Jayon Warehouses (B1)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Far north-west corner by the warehouses. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      2327,
+      410
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-02",
+    "name": "Spawn 2: North Fork Hajin River",
+    "category": "Squad Spawns",
+    "poi": "North Fork Hajin River (C1)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Northern riverbank along the North Fork of the Hajin River. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      2250,
+      694
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-03",
+    "name": "Spawn 3: Revolution Dam",
+    "category": "Squad Spawns",
+    "poi": "Revolution Dam (D2)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Northern perimeter overlooking Revolution Dam. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      1976,
+      1073
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-04",
+    "name": "Spawn 4: Tong-il Village",
+    "category": "Squad Spawns",
+    "poi": "Tong-il Village (D3)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "West side of Tong-il Village. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      1702,
+      1151
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-05",
+    "name": "Spawn 5: Russian Border Crossing",
+    "category": "Squad Spawns",
+    "poi": "Russian Border Crossing (E4)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Northern perimeter near the Russian Border Crossing. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      1618,
+      1346
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-06",
+    "name": "Spawn 6: Hajin River",
+    "category": "Squad Spawns",
+    "poi": "Hajin River North (G4)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Along the Hajin River northeast of Cheongun Village. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      1609,
+      1759
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-07",
+    "name": "Spawn 7: Oamsik Turtle Islands",
+    "category": "Squad Spawns",
+    "poi": "Oamsik Turtle Islands (I5)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Eastern coastal drop-in by Oamsik Turtle Islands. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      1228,
+      2365
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-08",
+    "name": "Spawn 8: Shoreline Station",
+    "category": "Squad Spawns",
+    "poi": "Shoreline Station (I6)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "East coast perimeter at Shoreline Station. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      976,
+      2406
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-09",
+    "name": "Spawn 9: Songdo Pier",
+    "category": "Squad Spawns",
+    "poi": "Songdo Pier (I7)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Southeast waterfront at Songdo Pier. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      614,
+      2412
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-10",
+    "name": "Spawn 10: South Island East",
+    "category": "Squad Spawns",
+    "poi": "South Island (I9)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Far southeast corner on South Island. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      245,
+      2377
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-11",
+    "name": "Spawn 11: South Island West",
+    "category": "Squad Spawns",
+    "poi": "South Island (H9)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Southern edge of South Island. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      140,
+      2011
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-12",
+    "name": "Spawn 12: Hajin River Heights",
+    "category": "Squad Spawns",
+    "poi": "Hajin River Heights South (F9)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Southern coastal ridge below Hajin River Heights. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      198,
+      1640
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-13",
+    "name": "Spawn 13: Namjin Riverside East",
+    "category": "Squad Spawns",
+    "poi": "Namjin Riverside (E9)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Southern perimeter at Namjin Riverside. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      185,
+      1342
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-14",
+    "name": "Spawn 14: Namjin Riverside West",
+    "category": "Squad Spawns",
+    "poi": "Namjin Riverside (D9)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Southwest riverside edge south of Imjin Farmland. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      167,
+      944
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-15",
+    "name": "Spawn 15: Deadtown South",
+    "category": "Squad Spawns",
+    "poi": "Deadtown (A8)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Southwest edge outside Deadtown. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      427,
+      317
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-16",
+    "name": "Spawn 16: Deadtown West",
+    "category": "Squad Spawns",
+    "poi": "Deadtown (A7)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Far western edge outside Deadtown. Dynamic Operations and Free Roam drop your squad on one of the 16 perimeter spawns around Hajin; expect neighboring squads on adjacent edge spawns at match start.",
+    "coords": [
+      795,
+      218
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central, dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 96,
+      "tier": "Very High",
+      "rationale": "Verified fixed infil coordinate (1 of 16 Free Roam / Dynamic Ops edge spawns)."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "spawn-op-silent-ledger",
+    "name": "Spawn: Operation Silent Ledger",
+    "category": "Squad Spawns",
+    "poi": "Cheongun Village South (F5)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m64rhb033x8aabr923chnfs7.webp",
+    "notes": "Story mission spawn for Operation Silent Ledger near Cheongun Village. Guaranteed fixed spawn point—identical every time your squad deploys on this Operation.",
+    "coords": [
+      1315,
+      1462
+    ],
+    "radius": 55,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 100,
+      "tier": "Very High",
+      "rationale": "Guaranteed fixed story mission infil point—identical every run."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
+  },
+  {
+    "id": "spawn-op-critical-extraction",
+    "name": "Spawn: Operation Critical Extraction",
+    "category": "Squad Spawns",
+    "poi": "The Grid North (G5)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m64rhb033x8aabr923chnfs7.webp",
+    "notes": "Story mission spawn for Operation Critical Extraction north of The Grid. Guaranteed fixed spawn point—identical every time your squad deploys on this Operation.",
+    "coords": [
+      1281,
+      1943
+    ],
+    "radius": 55,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 100,
+      "tier": "Very High",
+      "rationale": "Guaranteed fixed story mission infil point—identical every run."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
+  },
+  {
+    "id": "spawn-op-fallen-ember",
+    "name": "Spawn: Operation Fallen Ember",
+    "category": "Squad Spawns",
+    "poi": "Expressway No. 1 (H5)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m64rhb033x8aabr923chnfs7.webp",
+    "notes": "Story mission spawn for Operation Fallen Ember near Expressway No. 1. Guaranteed fixed spawn point—identical every time your squad deploys on this Operation.",
+    "coords": [
+      1200,
+      2188
+    ],
+    "radius": 55,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 100,
+      "tier": "Very High",
+      "rationale": "Guaranteed fixed story mission infil point—identical every run."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
+  },
+  {
+    "id": "spawn-op-shopping-hacks",
+    "name": "Spawn: Operation Shopping Hacks",
+    "category": "Squad Spawns",
+    "poi": "NuriGO Mall (H6)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m64rhb033x8aabr923chnfs7.webp",
+    "notes": "Story mission spawn for Operation Shopping Hacks at NuriGO Mall. Guaranteed fixed spawn point—identical every time your squad deploys on this Operation.",
+    "coords": [
+      1042,
+      2018
+    ],
+    "radius": 55,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 100,
+      "tier": "Very High",
+      "rationale": "Guaranteed fixed story mission infil point—identical every run."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
+  },
+  {
+    "id": "spawn-op-grid-assault",
+    "name": "Spawn: Operation Grid Assault",
+    "category": "Squad Spawns",
+    "poi": "The Grid (G6)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m64rhb033x8aabr923chnfs7.webp",
+    "notes": "Story mission spawn for Operation Grid Assault inside The Grid. Guaranteed fixed spawn point—identical every time your squad deploys on this Operation.",
+    "coords": [
+      1000,
+      1974
+    ],
+    "radius": 55,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 100,
+      "tier": "Very High",
+      "rationale": "Guaranteed fixed story mission infil point—identical every run."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
+  },
+  {
+    "id": "spawn-op-iron-citadel",
+    "name": "Spawn: Operation Iron Citadel",
+    "category": "Squad Spawns",
+    "poi": "North Korean Wilderness (B7)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m64rhb033x8aabr923chnfs7.webp",
+    "notes": "Story mission spawn for Operation Iron Citadel on a forest trail in the North Korean Wilderness. Guaranteed fixed spawn point—identical every time your squad deploys on this Operation.",
+    "coords": [
+      828,
+      446
+    ],
+    "radius": 55,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central & dmzmap.net",
+    "confidence": {
+      "score": 100,
+      "tier": "Very High",
+      "rationale": "Guaranteed fixed story mission infil point—identical every run."
+    },
+    "rarity": null,
+    "spawnType": "fixed"
+  },
+  {
+    "id": "final-exfil-jayon",
+    "name": "Final Exfil: Jayon Warehouses",
+    "category": "Final Exfils",
+    "poi": "Jayon Warehouses (B2)",
+    "icon": "./assets/final-exfil.svg",
+    "notes": "Northwest perimeter Final Exfil (White Chopper). Activates once radiation expands from the south/east and consumes standard exfils. Counts toward Final Exfil DMZ Orders; watch surrounding warehouse rooftops for campers.",
+    "coords": [
+      2054,
+      436
+    ],
+    "radius": 85,
+    "zoneType": "poi",
+    "source": "Verified: dmzmap.net, MapGenie & CoD Central",
+    "confidence": {
+      "score": 76,
+      "tier": "High",
+      "rationale": "Confirmed across dmzmap.net & MapGenie; 1 Final Exfil activates dynamically per match opposite the radiation spread."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "final-exfil-songdo-island",
+    "name": "Final Exfil: Songdo Wharf Northern Island",
+    "category": "Final Exfils",
+    "poi": "Songdo Wharf North / Shoreline (I6)",
+    "icon": "./assets/final-exfil.svg",
+    "notes": "Eastern island Final Exfil north of Songdo Wharf (White Chopper). Activates when radiation spreads from the west/northwest. Bring smoke grenades for open coastal approaches.",
+    "coords": [
+      976,
+      2406
+    ],
+    "radius": 85,
+    "zoneType": "poi",
+    "source": "Verified: dmzmap.net & CoD Central",
+    "confidence": {
+      "score": 70,
+      "tier": "High",
+      "rationale": "Verified Final Exfil LZ on dmzmap.net; 1 Final Exfil activates dynamically per match opposite the radiation spread."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "final-exfil-se-highway",
+    "name": "Final Exfil: Southeastern Highway",
+    "category": "Final Exfils",
+    "poi": "Songdo Pier / SE Highway (I7)",
+    "icon": "./assets/final-exfil.svg",
+    "notes": "Southeastern highway Final Exfil near Songdo Pier (White Chopper). Activates as the last active extraction when standard exfils are overrun by gas. High PvP & AI traffic.",
+    "coords": [
+      705,
+      2468
+    ],
+    "radius": 85,
+    "zoneType": "poi",
+    "source": "Verified: dmzmap.net, MapGenie & CoD Central",
+    "confidence": {
+      "score": 76,
+      "tier": "High",
+      "rationale": "Confirmed across dmzmap.net & MapGenie; 1 Final Exfil activates dynamically per match opposite the radiation spread."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "final-exfil-river-heights",
+    "name": "Final Exfil: Hajin River Heights Jetty",
+    "category": "Final Exfils",
+    "poi": "Hajin River Heights Jetty (F8)",
+    "icon": "./assets/final-exfil.svg",
+    "notes": "Southern waterfront jetty Final Exfil below Hajin River Heights (White Chopper). Activates when radiation pushes down from the north. Watch elevated cliffs overlooking the jetty.",
+    "coords": [
+      342,
+      1670
+    ],
+    "radius": 85,
+    "zoneType": "poi",
+    "source": "Verified: dmzmap.net & CoD Central",
+    "confidence": {
+      "score": 70,
+      "tier": "High",
+      "rationale": "Verified Final Exfil LZ on dmzmap.net; 1 Final Exfil activates dynamically per match opposite the radiation spread."
+    },
+    "rarity": null,
+    "spawnType": "randomized"
+  },
+  {
+    "id": "final-exfil-jayon-east",
+    "name": "Final Exfil: Jayon Warehouses East",
+    "category": "Final Exfils",
+    "rarity": null,
+    "spawnType": "randomized",
+    "poi": "Jayon Warehouses / Hanrim Border (C2)",
+    "icon": "./assets/final-exfil.svg",
+    "notes": "Northern Final Exfil (White Chopper) northeast of Jayon Warehouses bordering Hanrim Village. Independently confirmed on both dmzmap.net and MapGenie.",
+    "coords": [
+      2182,
+      706
+    ],
+    "radius": 85,
+    "zoneType": "poi",
+    "source": "Verified: dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 76,
+      "tier": "High",
+      "rationale": "Confirmed across both dmzmap.net & MapGenie; 1 Final Exfil activates dynamically per match."
+    }
+  },
+  {
+    "id": "final-exfil-songdo-south",
+    "name": "Final Exfil: Songdo Wharf Island",
+    "category": "Final Exfils",
+    "rarity": null,
+    "spawnType": "randomized",
+    "poi": "Songdo Wharf South Island (I7)",
+    "icon": "./assets/final-exfil.svg",
+    "notes": "Eastern island Final Exfil south of Songdo Wharf (White Chopper). Independently confirmed on both dmzmap.net and MapGenie.",
+    "coords": [
+      643,
+      2373
+    ],
+    "radius": 85,
+    "zoneType": "poi",
+    "source": "Verified: dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 76,
+      "tier": "High",
+      "rationale": "Confirmed across both dmzmap.net & MapGenie; 1 Final Exfil activates dynamically per match."
+    }
+  },
+  {
+    "id": "final-exfil-deadtown-bridge",
+    "name": "Final Exfil: Deadtown Western Bridge",
+    "category": "Final Exfils",
+    "rarity": null,
+    "spawnType": "randomized",
+    "poi": "Deadtown West Bridge (A7)",
+    "icon": "./assets/final-exfil.svg",
+    "notes": "Western perimeter Final Exfil by the Deadtown Western Bridge (White Chopper). Activates when radiation pushes west from Haneul Nuclear Reactor / Songdo.",
+    "coords": [
+      756,
+      302
+    ],
+    "radius": 85,
+    "zoneType": "poi",
+    "source": "Verified: dmzmap.net",
+    "confidence": {
+      "score": 68,
+      "tier": "Medium",
+      "rationale": "Listed on dmzmap.net Final Exfil layer; 1 Final Exfil activates dynamically per match."
+    }
+  },
+  {
+    "id": "spawn-17-prison-west",
+    "name": "Spawn 17: 14th Political Prison West",
+    "category": "Squad Spawns",
+    "rarity": null,
+    "spawnType": "randomized",
+    "poi": "14th Political Prison West (B3)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Western perimeter squad spawn outside 14th Political Prison. Independently verified on both dmzmap.net and MapGenie.",
+    "coords": [
+      1782,
+      389
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: dmzmap.net & MapGenie",
+    "confidence": {
+      "score": 92,
+      "tier": "Very High",
+      "rationale": "Independently verified perimeter infil spawn on both dmzmap.net & MapGenie."
+    }
+  },
+  {
+    "id": "spawn-18-airbase-west",
+    "name": "Spawn 18: Chang-san Air Base West",
+    "category": "Squad Spawns",
+    "rarity": null,
+    "spawnType": "randomized",
+    "poi": "Chang-san Air Base West (A5)",
+    "icon": "https://cdn.dmzhub.gg/storage/map-icons/01m5fjzg7n8eve677f0nfaz3n7.webp",
+    "notes": "Western perimeter squad spawn outside Chang-san Air Base. Verified on dmzmap.net; expect fast rotations into Air Base hangars.",
+    "coords": [
+      1201,
+      274
+    ],
+    "radius": 60,
+    "zoneType": "exact",
+    "source": "Verified: dmzmap.net",
+    "confidence": {
+      "score": 88,
+      "tier": "Very High",
+      "rationale": "Verified western perimeter infil spawn on dmzmap.net."
+    }
+  },
+  {
+    "id": "key-airbase-access",
+    "name": "Air Base Access Card (Multi Use)",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "Chang-san Air Base (B5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/card-epic.webp",
+    "notes": "Keycard door to the server room in Admin Complex No. 2 (Chang-san Air Base). Notable loot: Upgrade terminal converts this into the Air Base Armory Card (Single Use) for the bunker armory.",
+    "coords": [
+      1113,
+      447
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (B5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-airbase-armory",
+    "name": "Air Base Armory Card (Single Use)",
+    "category": "Key Rooms",
+    "rarity": "Legendary",
+    "poi": "Chang-san Air Base Bunker (B6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-legendary.webp",
+    "notes": "Armory doors inside the Chang-san Air Base Bunker (entered via Entrance Garage; also requires 6-digit match code from Control Room, admin offices, and medical wing notes). Notable loot: Multiple weapons lockers (Epic guns, weapon manual, 3D printer recipes, valuables) and the Air Base DRC Weapons Locker.",
+    "coords": [
+      1040,
+      435
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Legendary key room door location (B6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-airbase-drc",
+    "name": "Air Base DRC Weapons Locker",
+    "category": "Key Rooms",
+    "rarity": "Ultra",
+    "poi": "Chang-san Air Base Bunker (B6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-ultra.webp",
+    "notes": "Yellow-and-blue DRC locker inside The Armory of the Chang-san Air Base Bunker (spawns along different walls/corners ~12 m apart). Notable loot: Elite Weapons Locker ($5,500+ logged; Epic pistol w/ attachments, 3D printer recipe, Weak NVGs, Nuclear Program Files, Encrypted Archive, 3-Plate Helmet Armor, weapon manual).",
+    "coords": [
+      1007,
+      435
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Ultra key room door location (B6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-bank-cheongun",
+    "name": "Bank Branch Vault Access (Cheongun Village)",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Cheongun Village Hanex Bank (F4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Vault door of Hanex Bank branch in Cheongun Village (south side of main road, east of roundabout; requires car battery in fuse box, card at security door in red office, and 3-digit lobby note + guessed 4th digit). Notable loot: 2 safes with cash and valuables (Cipher Code Ledger, Nuclear Program Files).",
+    "coords": [
+      1410,
+      1561
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (F4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-bank-wolves",
+    "name": "Bank Branch Vault Access (Wolves Stadium)",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Wolves Stadium Hanex Bank (G8)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Vault door of Hanex Bank branch just south of Wolves Stadium next to the gas station (requires car battery, card swipe, lobby note + 4th digit). Notable loot: $15,600+ logged; 2 safes with valuables/cash (Gold Skull, Cipher Code Ledger).",
+    "coords": [
+      542,
+      1730
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (G8) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-blackmarket-hanrim",
+    "name": "Blackmarket Weapons Locker (Hanrim Village)",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Hanrim Village (C2)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Basement back room (through armored door) of the Hanrim Village Blackmarket; unlocks 1 of the 2 weapons lockers. Notable loot: $4,200–$16,750/opening; Uncommon Oris 8.6 & Sang 9mm, Nuclear Program Files, 2-Plate Armor Vest, Throwing Knives.",
+    "coords": [
+      2035,
+      862
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (C2) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-blackmarket-deadtown",
+    "name": "Blackmarket Weapons Locker (South Deadtown)",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Deadtown South (B7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Basement back room (through armored door) of the south Deadtown Blackmarket; unlocks 1 of the 2 weapons lockers. Notable loot: $4,200–$16,750/opening; Epic VEL 46, Epic Cronen Squall (or Epic Kastov 762 / Rare MP7), 2-Plate Armor Vest, Control Unit, Rigid Synthetics.",
+    "coords": [
+      658,
+      500
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (B7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-coin-mining",
+    "name": "Coin Mining Den",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "NuriGO West (G6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "NuriGO West apartment block directly east of the westernmost gas station inside NuriGO Mall; south stairwell (red railings) to landing 3, grey door under \"Office\" sign. Notable loot: $11,400–$16,150; 22 containers (7 server blades, 3 computers, 3 armor boxes, 2 MINA MS41 crates, rifle case, Manual: .50 GS).",
+    "coords": [
+      1062,
+      1905
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (G6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-commandant-office",
+    "name": "Commandant Office",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "Chang-san Air Base (B5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-epic.webp",
+    "notes": "2nd floor of Admin Complex No. 2 at Chang-san Air Base (north front door, back stairs up and left, first door on left under Conference Room sign). Notable loot: $11,650–$30,050; 12 containers (5 military lockers, 2 weapons lockers, 2 rifle cases, supply crate; Ultra Finn LMG, Legendary Cronen Squall).",
+    "coords": [
+      1115,
+      460
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (B5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-counting-room",
+    "name": "Counting Room Vault",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "Heavenly Luck Casino (F4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-epic.webp",
+    "notes": "Main floor of Heavenly Luck Casino (south main doors -> cashier hall -> \"No Public Access\" door -> back offices -> dark wooden door with keypad beside it). Notable loot: $25,400; 10 containers across 3 rooms (2 safes & weapons locker behind steel door, rifle case, Artillery Beacon Recipe $5,000, Nuclear Program Files).",
+    "coords": [
+      1515,
+      1634
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (F4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-downtown-lobby",
+    "name": "Downtown Branch Lobby Main",
+    "category": "Key Rooms",
+    "rarity": "Uncommon",
+    "poi": "The Grid Hanex Bank (G6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-uncommon.webp",
+    "notes": "Glass front double doors up the steps of the white Hanex Bank branch on the north edge of The Grid across from NuriGO West. Notable loot: $2,900; lobby, upper offices, underground car park, roof (Cache with Vault Armory key, Encrypted Archive, Bank Branch Vault Access card).",
+    "coords": [
+      1013,
+      1884
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Uncommon key room door location (G6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-executive-arms",
+    "name": "Executive Arms Auction",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "DBN Headquarters / The Grid (G6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-epic.webp",
+    "notes": "Top floor of DBN Headquarters (tallest tower in The Grid); stairwell rope to floor 10, stairs + 2nd rope, pink-carpet corridor along atrium, dark teal double door next to Dining Room sign. Notable loot: $18,500–$24,700; 14 containers (safe, supply crate, 2 rifle cases, 7 lockers; Cipher Code Ledger & W.M.D. Manifest $5,000 each).",
+    "coords": [
+      948,
+      1958
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (G6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-field-depot",
+    "name": "Field Depot",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Chang-san Air Base (B5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Ground (1st) floor of the large military supply warehouse northeast of the clinic at Chang-san Air Base (open shutter with emblem, across green-crate hall, left into side corridor). Notable loot: $3,100–$10,100; 4 military lockers, 2 MINA MS41 footlockers, armor box (Legendary Parachute $5,000, Hazard Storehouse key, SAM Airburst Turret).",
+    "coords": [
+      1209,
+      510
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (B5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-fire-cheongun",
+    "name": "Fire Station Storage (Cheongun Village)",
+    "category": "Key Rooms",
+    "rarity": "Uncommon",
+    "poi": "Cheongun Village West (E4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-uncommon.webp",
+    "notes": "Upstairs in western Cheongun Village fire station (up stairs past gym floor, yellow/red-striped corridor, brown wooden door by stairwell). Notable loot: $4,600–$7,600; 2 Chemical Storage cabinets, first aid cache, hazmat rack (Zip Gun Recipe, Binding Catalysts, Nitro Compounds, Chemicals).",
+    "coords": [
+      1403,
+      1438
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Uncommon key room door location (E4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-fire-nurigo",
+    "name": "Fire Station Storage (NuriGO Mall)",
+    "category": "Key Rooms",
+    "rarity": "Uncommon",
+    "poi": "NuriGO Mall East (H6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-uncommon.webp",
+    "notes": "Upstairs in eastern NuriGO Mall fire station (up stairs past gym floor, yellow/red-striped corridor, brown wooden door by stairwell next to red lockers). Notable loot: $4,600–$7,600; 2 Chemical Storage cabinets, first aid cache (2 Epic Durable Gas Masks, Binding Catalysts, Nitro Compounds, Chemicals).",
+    "coords": [
+      1003,
+      2146
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Uncommon key room door location (H6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-gangbyeon-b",
+    "name": "Gangbyeon Apartment B",
+    "category": "Key Rooms",
+    "rarity": "Uncommon",
+    "poi": "Compound Echo / Hajin River Heights (G7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-uncommon.webp",
+    "notes": "Front glass double doors of Apartment Block B at Compound Echo (Hajin River Heights), behind concrete barriers up front steps (stronghold w/ SAM site on roof). Notable loot: $17,600–$38,350; 21–27 containers across apartments (2 W.M.D. Manifests, Epic VEL 46, Bomb Glider, Comms Module, Nuclear Program Files).",
+    "coords": [
+      579,
+      1954
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Uncommon key room door location (G7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-gas-electrical",
+    "name": "Gas Station Electrical Room",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Construction Zone South (H7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Basement under Korin Oil gas station on south side of Construction Zone (SE of The Grid); back door of shop -> stairs down -> grey metal door on brick wall with blue stripe. Notable loot: $8,650; 17 containers (4 server blades, 3 industrial lockers, 3 ammo boxes, 2 armor boxes; Epic Turned Components, 5 CPUs).",
+    "coords": [
+      726,
+      2116
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (H7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-gorani-overlook",
+    "name": "Gorani's Scout Overlook",
+    "category": "Key Rooms",
+    "rarity": "Legendary",
+    "poi": "Imjin Farmland Rice Mill (D8)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-legendary.webp",
+    "notes": "Fortified overlook at the very top of the main Rice Mill building in Imjin Farmland (climb pipe, broken stairs, conveyor, steel stairs -> grey steel door with red Korean hazard sign). Notable loot: $20,350; Lieutenant crate (Legendary Incisor), 2 weapons lockers, rifle case, 5 military lockers, 2 equipment cases.",
+    "coords": [
+      499,
+      1086
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Legendary key room door location (D8) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-gunstore-cheongun",
+    "name": "Gun Store Weapons Locker (Cheongun Village)",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Cheongun Village West (E4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Basement corridor dark room in the gun store across from the Cheongun Village police station; unlocks 1 of 3 green weapons lockers. Notable loot: $4,300–$9,550; 2 weapons + extras (Hyeon Burst, Rezi 12, Oris 8.6, Degraded Execution Footage, Portable Radar, Epic Medium Scavenger Backpack).",
+    "coords": [
+      1545,
+      1427
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (E4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-gunstore-songdo",
+    "name": "Gun Store Weapons Locker (Songdo Wharf)",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Songdo Wharf North (I6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Basement corridor dark room in the red-fronted gun store in north Songdo Wharf; unlocks 1 of 3 green weapons lockers. Notable loot: $4,300–$9,550; 2 weapons + extras (Rare Han 86, Nuclear Program Files, Detonators, Disposable Parachute).",
+    "coords": [
+      892,
+      2302
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (I6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-haejeok-radio",
+    "name": "Haejeok Radio Station",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Imjin Farmland North (D6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Upstairs broadcasting room in northernmost relay station in Imjin Farmland (white building under red mast, east concrete stairs -> lobby -> hallway w/ framed photos -> brown wooden door). Notable loot: $25,650–$26,800; 23 containers (12 server blades, 3 footlockers, 2 gaming PCs, green handprint safe, 2 Epic Comms Modules, Epic Power Regulator).",
+    "coords": [
+      897,
+      1064
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (D6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-haksan-school",
+    "name": "Haksan School Armory",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Deadtown (B7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "2nd floor classroom in school northeast of Re-Education Center in Deadtown (west outside concrete stairs up -> north walkway through white metal gate -> red wooden door w/ glass panes). Notable loot: $9,950; 13 containers (6 military lockers, 2 rifle cases, 2 footlockers; Encrypted Archive, Infantry Invasion Plans, Epic Medkit).",
+    "coords": [
+      802,
+      606
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (B7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-hanex-guard",
+    "name": "Hanex Guard Station",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "Hanex Bank Tower / The Grid (G6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-epic.webp",
+    "notes": "Upper floor (1 floor below roof) of Hanex Bank tower in The Grid, between two vault rooms near reception (via elevator/stairs/zipline). Notable loot: $18,550–$28,200; 8 containers (safe, 2 weapons lockers, 2 gaming PCs, rifle case, armor box; Legendary Warlord, Cipher Code Ledger, Epic Power Regulator).",
+    "coords": [
+      913,
+      1988
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (G6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-hanwoori-records",
+    "name": "Hanwoori Art Records Room",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "The Grid Southeast (G7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "1st floor back-left door of Hanwoori Design Complex (southeast building of The Grid with SAM site; north main entrance stairs -> 1st floor). Notable loot: $18,050–$26,700; 21–23 containers (14–15 filing cabinets, 2–3 gaming PCs, rifle case, military locker; Stim Recipe, Screamer Mine Recipe, Epic Power Regulator).",
+    "coords": [
+      755,
+      1988
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (G7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-hazard-storehouse",
+    "name": "Hazard Storehouse",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Haneul Nuclear Reactor South (I5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Material storage shed south of the cooling towers inside the Haneul Nuclear Reactor radiation zone (white corrugated shed with \"Storage\" sign, blue door on east side). Notable loot: $7,250; 19 containers (2 chemical storage cabinets, 5 industrial lockers, 5 military lockers, 2 footlockers, 2 tool boxes; Epic Medkit, resources).",
+    "coords": [
+      1334,
+      2340
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (I5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-hoesik-supply",
+    "name": "Hoesik Supply Room",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "Imjin Farmland Rice Mill (D8)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-epic.webp",
+    "notes": "Upstairs in the southernmost white office building (with blue stripe) at Rice Mill, Imjin Farmland (ground door -> wooden stairs up -> door with \"Storage\" sign). Notable loot: $21,450–$28,800; 7 containers (weapons locker, rifle case, 2 safes, Cache, 2 military lockers; Impact Warhead recipe, $2,000 cash, 5 rifles).",
+    "coords": [
+      391,
+      1113
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (D8) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-hospital-chem-lab",
+    "name": "Hospital Chemical Lab",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Mirae General Hospital (F5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Basement of Mirae General Hospital (front entrance -> lobby stairwell down 1 floor -> green-walled corridor -> brown wooden door w/ jacket beside it). Notable loot: $4,700; 3 EMT bags, yellow Cache (2 Epic Medkits, Infantry Invasion Plans, Binding Catalyst) + houses the 3 locked Hospital Chemical Lockers.",
+    "coords": [
+      1222,
+      1653
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (F5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-hospital-chem-lockers",
+    "name": "Hospital Chemical Lockers",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Mirae General Hospital (F5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Inside the Hospital Chemical Lab in Mirae General Hospital basement (far wall; unlocks 1 of 3 padlocked yellow chemical lockers per key). Notable loot: $8,400 across all 3; Chemicals & Synthetics, 2-Plate Helmet Armor Vest Recipe ($5,000), Ballistic Flight Logs, Detonators.",
+    "coords": [
+      1227,
+      1656
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (F5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-imjin-foreman",
+    "name": "Imjin Mill Foreman's Office",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Imjin Farmland Rice Mill (D8)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Upstairs at Rice Mill, Imjin Farmland (packaging hall 04 -> metal stairs right -> upper walkway & covered corridor -> door with \"Office\" sign). Notable loot: $6,650–$8,400; 17 containers (6 military lockers, 4 ammo boxes, Cache, rifle case, 2 footlockers; Encrypted Archive, Epic Medkit, Defibrillator, Recon Drone).",
+    "coords": [
+      508,
+      1094
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (D8) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-iskra-control",
+    "name": "Iskra's Control Room",
+    "category": "Key Rooms",
+    "rarity": "Legendary",
+    "poi": "Cheonwang Peak Array (F7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-legendary.webp",
+    "notes": "Floor 4 of main building at Cheonwang Peak Array (ground floor stairwell up to floor 4 -> door with card reader on landing). Notable loot: $49,850; 20 containers + 6-camera security station (LT crate w/ Legendary Widowmaker, Sanctioned Assassination List $10,000, Foreign Intelligence Targets $5,000, 2 server rooms).",
+    "coords": [
+      837,
+      1466
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Legendary key room door location (F7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-jangui-power",
+    "name": "Jang-ui's Converted Power Room",
+    "category": "Key Rooms",
+    "rarity": "Legendary",
+    "poi": "NuriGO Mall (H6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-legendary.webp",
+    "notes": "Lowest floor of NuriGO Mall next to the robodog course (glass shaft rope from plaza -> escalator down to dark bottom floor -> door at end of generator room). Notable loot: $29,550; 10 containers (LT crate w/ Ultra Rezi 12 $8,500 & Legendary Paektu $5,600, Epic Combat Drone, 2 weapons lockers, Power Regulator).",
+    "coords": [
+      1005,
+      2069
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Legendary key room door location (H6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-jintae-lounge",
+    "name": "Jin-Tae's Private Lounge",
+    "category": "Key Rooms",
+    "rarity": "Legendary",
+    "poi": "Heavenly Luck Casino (F4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-legendary.webp",
+    "notes": "Penthouse (floor 7) of Heavenly Luck Casino (casino floor -> green emergency exit -> stairs -> outdoor terrace -> 2nd stairwell to landing 7 -> stained-glass door down red-carpet hall). Notable loot: $35,400; 8 containers (LT crate w/ Legendary Finn LMG $8,500 & Highroller's Fortune, Combat Drone recipe $5,000).",
+    "coords": [
+      1530,
+      1595
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Legendary key room door location (F4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-kang-incinerator",
+    "name": "Kang's Arms Incinerator",
+    "category": "Key Rooms",
+    "rarity": "Legendary",
+    "poi": "The Citadel / 14th Political Prison (B3)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-legendary.webp",
+    "notes": "Floor 2 of central block of The Citadel (14th Political Prison); main entrance under red banner -> past cells -> stairwell to floor 2 -> big metal double door across hall. Notable loot: $28,250; 11 containers (LT crate w/ Legendary Incarcerator, NVGs, 2 Encrypted Archives, 2 weapons lockers, Power Regulator, PCB).",
+    "coords": [
+      1791,
+      592
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Legendary key room door location (B3) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-lucera-703",
+    "name": "Lucera Suite 703 Bedroom",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "Hotel Lucera (H7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-epic.webp",
+    "notes": "Bedroom inside Suite 703 of Hotel Lucera (stairs to floor 12 + 1 flight, or zipline up lift shaft -> right past broken section & fire stairs to 702/703; only bedroom is locked). Notable loot: $11,100–$23,300; 6–7 containers (2 weapons lockers, rifle case, supply crate; Screamer Mine recipe & Cipher Code Ledger $5,000 each, Legendary Artillery Beacon).",
+    "coords": [
+      838,
+      2001
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (H7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-mechanics-shack",
+    "name": "Mechanic's Shack",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Cheongun Village South (F5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Stand-alone shed with single white door directly south of Cheongun Village clinic (stone stairs -> past red-brick house -> alley along concrete wall). Notable loot: $8,400; 16 containers (7 military lockers, 2 footlockers, rifle case, armor box, tool chest, 2 Caches; Legendary Large Backpack, Signal 50, Regional Combat Notes).",
+    "coords": [
+      1328,
+      1482
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (F5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-militia-depot",
+    "name": "Militia Arms Depot",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Compound Echo / Hajin River Heights (G7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Apartment inside Block B at Compound Echo (Hajin River Heights), 1 flight up stairs inside Block B (requires Gangbyeon Apartment B key first to enter front doors). Notable loot: $14,200; 14 containers (3 caches, footlocker, rifle case, armor box, supply crate; Degraded Execution Footage, Nuclear Program Files, Infantry Invasion Plans).",
+    "coords": [
+      570,
+      1960
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (G7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-mill-bunker",
+    "name": "Mill Bunker",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Imjin Farmland Rice Mill (D8)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Bunker beneath the center Rice Mill building, behind the green door at the end of the lit back corridor inside the Grain Silo building. Notable loot: $38,700; 8 containers (safe w/ Gold Bar $25,000 & W.M.D. Manifest $5,000, 3 military lockers, Cache, footlocker, 2 military bags, Nuclear Program Files).",
+    "coords": [
+      494,
+      1083
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (D8) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-mill-explosives",
+    "name": "Mill Explosives Lab",
+    "category": "Key Rooms",
+    "rarity": "Uncommon",
+    "poi": "Imjin Farmland Rice Mill (D8)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-uncommon.webp",
+    "notes": "Upstairs room at Rice Mill (hall next to silos -> metal stairs -> upstairs hallway), next to Rice Mill Hidden Room. Note: since Season 1 this door often opens without a key. Notable loot: Shelves, table & passage into Rice Mill Hidden Room.",
+    "coords": [
+      466,
+      1082
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Uncommon key room door location (D8) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-mirae-electrical",
+    "name": "Mirae Electrical Room",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Mirae General Hospital Garage (F5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Level B2 of northwest parking garage at Mirae General Hospital (stairwell in small white P-sign building w/ red vending machine down to B2, or roller door from ring road -> grey door in purple wall). Notable loot: $8,750–$15,350; 16 containers (8 server blades, 2 MINA MS41 crates, tool chest/box, IT bags; Foreign Intelligence Targets, 3D printer parts).",
+    "coords": [
+      1290,
+      1637
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (F5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-netshin-it",
+    "name": "Netshin IT Room",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "Netshin Tech Complex / The Grid (G6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-epic.webp",
+    "notes": "Floor 14 of Netshin Tech Complex (The Grid); lobby dark stairwell to floor 14 -> caged mesh door behind server hall. Notable loot: $26,150–$44,950; 29 containers (23 server blades, weapons locker, supply crate, armor box, gaming PC; Signal 50, APOC-338, 2-Plate Ballistic Gel Vest, Small Secure Backpack, crafting electronics).",
+    "coords": [
+      940,
+      1850
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (G6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-netshin-security",
+    "name": "Netshin Security Office",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Netshin Tech Complex / The Grid (G6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Upper floor of Netshin Tech Complex (The Grid); stairwell up -> corridor -> green door with \"Security Wing\" sign. Notable loot: $5,850; 6 containers (rifle case, armor box, Cache, gaming PC, computer, military bag; $5,000 weapon manual, APOC-338).",
+    "coords": [
+      963,
+      1842
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (G6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-old-barber",
+    "name": "Old Barber Shop",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Songdo Wharf South (I7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "South side waterfront shops of Songdo Wharf, right of crab stall; grey double door under pink nail salon sign. Notable loot: $5,850–$11,300; 14 containers (4 military lockers, 2 MINA MS41 crates, rifle case, armor box, Cache; Epic Cipher Code Ledger, Legendary Revive Pistol).",
+    "coords": [
+      644,
+      2316
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (I7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-police-cheongun",
+    "name": "Police Station Armory (Cheongun Village)",
+    "category": "Key Rooms",
+    "rarity": "Uncommon",
+    "poi": "Cheongun Village Police (F4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-uncommon.webp",
+    "notes": "Basement cell block of Cheongun Village city police station (grey metal door between two barred cells). Notable loot: $2,600–$5,100; rifle case, armor box, footlocker, military bag, basic weapons locker (KG-7 Vulcan, Ballistic Fabric, CPUs).",
+    "coords": [
+      1524,
+      1484
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Uncommon key room door location (F4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-police-nurigo",
+    "name": "Police Station Armory (NuriGO Mall North)",
+    "category": "Key Rooms",
+    "rarity": "Uncommon",
+    "poi": "NuriGO Mall North Police (H5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-uncommon.webp",
+    "notes": "Basement cell block of NuriGO Mall north city police station (grey metal door between two barred cells). Notable loot: $2,600–$5,100; rifle case, armor box, footlocker, military bag, basic weapons locker.",
+    "coords": [
+      1118,
+      2077
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Uncommon key room door location (H5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-police-pyeonghwa",
+    "name": "Police Station Armory (Pyeonghwa Village)",
+    "category": "Key Rooms",
+    "rarity": "Uncommon",
+    "poi": "Pyeonghwa Village Police (C5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-uncommon.webp",
+    "notes": "Basement of small Pyeonghwa Village police station (past reception, stairs down -> dark green door next to barred hatch). Notable loot: $2,600–$5,100; rifle cases, military bag, basic weapons locker, Cache in cage.",
+    "coords": [
+      1385,
+      814
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Uncommon key room door location (C5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-police-revdam",
+    "name": "Police Station Armory (Revolution Dam)",
+    "category": "Key Rooms",
+    "rarity": "Uncommon",
+    "poi": "Revolution Dam Police (D3)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-uncommon.webp",
+    "notes": "Basement of small Revolution Dam police station (past reception, stairs down -> dark green door next to barred hatch). Notable loot: $2,600–$5,100; rifle cases, military bag, basic weapons locker, Cache in cage.",
+    "coords": [
+      1929,
+      1039
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Uncommon key room door location (D3) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-police-depository",
+    "name": "Police Weapon Depository",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "Wolves Stadium Police (G7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-epic.webp",
+    "notes": "Auxiliary police armory in white tiled building north of Wolves Stadium police station (past station gate along fence -> dark green metal door in tiled wall). Notable loot: $15,500–$17,400; 7 containers (green cache cabinet, weapons locker, 3 server-rack containers, 2 PCs; Railgun Sentry Recipe $5,000, Epic Oris 8.6, Epic Comms Module).",
+    "coords": [
+      669,
+      1837
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (G7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-prison-storage",
+    "name": "Prison Encampment Storage",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "14th Political Prison East (C3)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Southeast side of 14th Political Prison camp; big brown wooden double door in middle of long wooden barn with corrugated roof against fence. Notable loot: $2,900–$17,150; 11 containers (7 military lockers, 2 MINA MS41 footlockers, toolbox cache; Medium Backpack, Smelling Salts, random Vault Armory key).",
+    "coords": [
+      1731,
+      781
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (C3) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-rail-depot",
+    "name": "Rail Depot Storage",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Cheongun Train Depot (E5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Basement of train depot next to Cheongun Village fire station (green metal door with keyhole handle next to green ventilated lockers). Notable loot: $10,900–$15,150; 15 containers (5 military lockers, 4 caches, 2 suitcases, 2 MINA MS41 crates, rifle case, supply crate; crafting resources, Finn LMG manual).",
+    "coords": [
+      1386,
+      1390
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (E5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-reed-annex",
+    "name": "Re-Education Center Annex",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "Deadtown / Re-Education Center (B7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-epic.webp",
+    "notes": "Ground floor annex of Re-Education Center (largest building in Deadtown); main entrance between sandbags -> lobby -> tan corridor left -> plain wooden door past \"No Public Access\" sign. Notable loot: $14,700; 8 containers (2 weapons lockers, 2 ammo boxes, 2 armor boxes, rifle case; Epic Finn LMG, Epic Medium Scavenger Backpack, 2-Plate Ballistic Gel Vest blueprint).",
+    "coords": [
+      734,
+      544
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (B7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-reactor02-control",
+    "name": "Reactor 02 Control Room",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Haneul Nuclear Reactor (H4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Upper floor of Reactor 02 at Haneul Nuclear Reactor (radiation zone; climb outside pipe onto ledge -> entrance -> dark stairwell -> grey door at top). Notable loot: $12,600–$15,650; 20 containers (5 PCs, gaming PC, 4 military lockers, chemical storage, 2 MINA MS41 crates, rifle case, 3 Legendary Hazmat Suits on wall).",
+    "coords": [
+      1599,
+      2265
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (H4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-reactor-drc",
+    "name": "Reactor DRC Locker",
+    "category": "Key Rooms",
+    "rarity": "Ultra",
+    "poi": "Haneul Nuclear Reactor (H4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-ultra.webp",
+    "notes": "Underwater at the bottom of the irradiated pool inside Reactor 02 (round building; outside ladders -> roof -> walkway -> door marked \"Nuclear Reactor 1\" -> dive into pool). Notable loot: $18,650; Elite Weapons Locker (Ultra Large Secure Backpack, Epic AR, weapon manual, Nuclear Program Files, Structural Alloy).",
+    "coords": [
+      1580,
+      2273
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Ultra key room door location (H4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-roze-armory",
+    "name": "Roze's Highrise Armory",
+    "category": "Key Rooms",
+    "rarity": "Legendary",
+    "poi": "Netshin Tech Complex / The Grid (G6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-legendary.webp",
+    "notes": "Floor 14 of Netshin Tech Complex (The Grid); lobby stairwell up to floor 14 -> glass corridor -> dark glass office door in green wall under Korean office sign. Notable loot: $48,000–$62,850; 6 containers (LT crate w/ The Kraken $25,600, Ultra 3-Plate Ballistic Gel Vest $15,000, Legendary CSG-35, 2 weapons lockers, rifle case).",
+    "coords": [
+      927,
+      1895
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Legendary key room door location (G6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-shop-records",
+    "name": "Shop Records Room",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Wolves Stadium Clinic South (F7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Above Goh24 supermart (green front) just south of Wolves Stadium clinic; green outside stairs up to grey glass door with Korean estate agent posters. Notable loot: $5,550–$7,600; 17 containers (8 filing cabinets, 2 MINA MS41 footlockers, 3 military lockers, computer, rifle case; Encrypted Archive, Epic Ballistic Fabric).",
+    "coords": [
+      609,
+      1674
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (F7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-supreme-bunker",
+    "name": "Supreme Leader's Bunker Access Card",
+    "category": "Key Rooms",
+    "rarity": "Legendary",
+    "poi": "Chang-san Air Base Bunker (B6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/card-legendary.webp",
+    "notes": "Bottom of Chang-san Air Base bunker (garage entrance -> corridors past red banner -> stairwell down -> big grey blast door with red star emblem). Notable loot: $27,350; 11 containers in Supreme Leader's suite (LT crate w/ Legendary Dreadnought $8,000 & Legendary Revive Pistol, 2 weapons lockers w/ Epic Cronen Squall & Nuclear Program Files).",
+    "coords": [
+      1083,
+      434
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Legendary key room door location (B6) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-chemist-armory",
+    "name": "The Chemist's Secure Armory",
+    "category": "Key Rooms",
+    "rarity": "Legendary",
+    "poi": "Haneul Nuclear Reactor NE (I4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-legendary.webp",
+    "notes": "Concrete bunker with white double doors on northeast side of Haneul Nuclear Reactor compound, a few steps inside radiation zone. Notable loot: $32,050; LT crate (Legendary Chemical Reaction AR, Railgun Sentry, Revive Pistol), 2 weapons lockers (W.M.D. Manifest), chemical storage cabinet, Durable Gas Masks.",
+    "coords": [
+      1602,
+      2340
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Legendary key room door location (I4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-doctor-office",
+    "name": "The Doctor's Command Office",
+    "category": "Key Rooms",
+    "rarity": "Legendary",
+    "poi": "Mirae General Hospital (F5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-legendary.webp",
+    "notes": "Floor 7 converted conference room of Mirae General Hospital (lobby stairwell to floor 7 -> doors for offices 701–712 / conf room 704–705 -> down corridor to brown wooden door w/ card reader). Notable loot: $28,150; LT crate (Legendary Doctor's Salve AR), 2 weapons lockers, 5 military lockers, 2 rifle cases, Volatile Explosives on table.",
+    "coords": [
+      1225,
+      1645
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Legendary key room door location (F5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-underground-propaganda",
+    "name": "Underground Propaganda Store Room",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Deadtown / Re-Education Center (B7)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Blue door in basement cell block of Re-Education Center (Deadtown). Notable loot: $4,950–$9,650; 1 Cache + 2 levers unlocking 2 barred cells (left cell: safe, weapons locker, Nuclear Program Files, Executive Arms Auction key; right cell: weapons locker, Legendary Revive Pistol, Han 86).",
+    "coords": [
+      759,
+      540
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (B7) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-utility-maint",
+    "name": "Utility Maintenance Storage",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Haneul Nuclear Reactor SW (H4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "Beneath transformer yard next to Reactor 01 (SW side of Haneul Nuclear Reactor in radiation fog); sunken concrete stairs -> red entrance -> basement corridor -> brown metal door w/ fuse box. Notable loot: $1,050–$5,150; 6 containers (chemical storage, 4 military lockers, military bag; Nuclear Program Files, Defibrillator).",
+    "coords": [
+      1487,
+      2240
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (H4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-vault-armory",
+    "name": "Vault Armory",
+    "category": "Key Rooms",
+    "rarity": "Epic",
+    "poi": "Heavenly Luck Casino Garage (F4)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-epic.webp",
+    "notes": "Underground parking of Heavenly Luck Casino (north entrance -> right into west wing -> back double doors down to garage -> caged mesh door at foot of NW stairs). Notable loot: $9,600–$35,850; 11 containers (2 weapons lockers, 2 rifle cases, 2 armor boxes, 3 server blades; Epic/Ultra guns like ISO Nightshade, Type 73 LMG, Patriot XMR, RPG-8, Combat Drone).",
+    "coords": [
+      1517,
+      1577
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Epic key room door location (F4) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-weapons-mod",
+    "name": "Weapons Mod Workshop",
+    "category": "Key Rooms",
+    "rarity": "Rare",
+    "poi": "Chang-san Air Base West (B5)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-rare.webp",
+    "notes": "2nd floor of military repair garage directly west of base clinic at Chang-san Air Base (wide dark south opening under red banner -> metal stairs up -> west to grey metal door). Notable loot: $17,550–$28,200; 14 containers (5 military lockers, 2 rifle cases, 2 tool boxes, Cache; Cipher Code Ledger & Small Secure Backpack recipe $5,000 each, Epic 2-Plate Helmet Armor Vest).",
+    "coords": [
+      1174,
+      403
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Rare key room door location (B5) on CoD Central Hajin Map & Keys Guide."
+    }
+  },
+  {
+    "id": "key-grid-side-access",
+    "name": "The Grid Side Access",
+    "category": "Key Rooms",
+    "rarity": "Uncommon",
+    "poi": "The Grid Northeast (G6)",
+    "icon": "https://codcentral.net/assets/library/mw4/dmz/map/key-uncommon.webp",
+    "notes": "Grey metal perimeter door low in the wall behind a \"No Entry\" sign on the northeast edge of The Grid (across the road from NuriGO Mall, comes out next to DBN Headquarters). Notable loot: None (walk-through shortcut into The Grid only; grants 600 XP).",
+    "coords": [
+      971,
+      1984
+    ],
+    "radius": 48,
+    "zoneType": "exact",
+    "source": "Verified: CoD Central Hajin Map & Keys Guide",
+    "confidence": {
+      "score": 95,
+      "tier": "Very High",
+      "rationale": "Verified fixed Uncommon key room door location (G6) on CoD Central Hajin Map & Keys Guide."
+    }
   }
 ]

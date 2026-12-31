@@ -1,6 +1,7 @@
 {
   "name": "dmz-hajin-resource-locator",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "author": "Hostile Soldier",
   "private": true,
   "type": "module",
   "description": "Lightweight dark tactical Call of Duty DMZ resource locator dashboard built with Vite and Leaflet.js.",

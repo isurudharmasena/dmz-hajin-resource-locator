@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#080c11" />
+    <meta name="author" content="Hostile Soldier" />
     <title>MW4 DMZ // Hajin Resource Locator</title>
     <link rel="icon" type="image/svg+xml" href="./assets/tactical-grid.svg" />
   </head>
@@ -15,6 +16,7 @@
           <span>MW4 DMZ // RESTRICTED TAC-MAP</span>
         </div>
         <h2 id="auth-title" class="auth-title">Hajin Resource Locator</h2>
+        <div class="creator-byline">by Hostile Soldier</div>
         <p class="auth-subtitle">Enter squad passcode to access the interactive tactical map.</p>
         <label class="hud-label" for="passcode-input">Passcode</label>
         <input
@@ -43,11 +45,18 @@
         </div>
 
         <header class="hud-header">
-          <div class="hud-eyebrow">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>MW4 DMZ // HAJIN TAC-MAP</span>
+          <div class="hud-eyebrow-row">
+            <div class="hud-eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>MW4 DMZ // HAJIN TAC-MAP</span>
+            </div>
+            <button id="open-changelog-btn" class="version-pill" type="button" title="View release notes">
+              <span id="version-pill-text">v1.1</span>
+              <span id="version-new-dot" class="version-new-dot" aria-hidden="true" hidden></span>
+            </button>
           </div>
           <h1 class="hud-title">Hajin Resource Locator</h1>
+          <div class="creator-byline">by Hostile Soldier</div>
           <p class="hud-subtitle">Interactive loot, safe &amp; manual tracker for Hajin.</p>
         </header>
 
@@ -64,10 +73,13 @@
 
         <section class="hud-section">
           <div class="hud-section-head">
-            <span class="hud-label">Rarity Tiers</span>
+            <span class="hud-label">Quick Filters</span>
             <button id="toggle-all-btn" class="hud-link-btn" type="button">Clear All</button>
           </div>
+          <div class="hud-sublabel">Rarity Tiers (Resources, Ingredients &amp; Keys)</div>
           <div id="rarity-filters" class="rarity-grid" role="group" aria-label="Rarity tier filters"></div>
+          <div class="hud-sublabel">Infil Status (Tactical Locations)</div>
+          <div id="spawn-type-filters" class="spawn-type-grid" role="group" aria-label="Infil randomization filters"></div>
         </section>
 
         <section class="hud-section">
@@ -104,6 +116,9 @@
           <button id="toggle-zones-btn" class="hud-btn is-active" type="button" aria-pressed="true">
             Zones: ON
           </button>
+          <button id="open-help-btn" class="hud-btn hud-btn--icon" type="button" title="How to navigate this dashboard" aria-label="Open navigation help guide">
+            ?
+          </button>
           <button id="pin-picker-btn" class="hud-btn hud-btn--dev" type="button" hidden aria-pressed="false">
             Dev: Pin Picker OFF
           </button>
@@ -126,6 +141,66 @@
 
         <div id="hud-toast" class="hud-toast" role="status" aria-live="polite" hidden></div>
       </main>
+    </div>
+
+    <!-- What's New / Release Notes Modal -->
+    <div id="changelog-modal" class="hud-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="changelog-title" hidden>
+      <div class="hud-modal-card">
+        <div class="hud-modal-head">
+          <div>
+            <div class="hud-eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="changelog-eyebrow">NEW UPDATE // v1.1</span>
+            </div>
+            <h2 id="changelog-title" class="hud-modal-title">What&rsquo;s New in Hajin Locator</h2>
+          </div>
+          <button id="close-changelog-btn" class="hud-modal-close" type="button" aria-label="Close release notes">&times;</button>
+        </div>
+        <div id="changelog-body" class="hud-modal-body"></div>
+        <div class="hud-modal-footer">
+          <button id="ack-changelog-btn" class="auth-submit-btn" type="button">Continue to Map</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Navigation Help Page / Modal -->
+    <div id="help-modal" class="hud-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+      <div class="hud-modal-card hud-modal-card--wide">
+        <div class="hud-modal-head">
+          <div>
+            <div class="hud-eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>OPERATOR GUIDE // QUICK NAVIGATION</span>
+            </div>
+            <h2 id="help-title" class="hud-modal-title">How to Use This Dashboard</h2>
+          </div>
+          <button id="close-help-btn" class="hud-modal-close" type="button" aria-label="Close help guide">&times;</button>
+        </div>
+        <div class="hud-modal-body">
+          <div class="help-grid">
+            <article class="help-card">
+              <h3 class="help-card-title">1. Map &amp; Proximity Zones</h3>
+              <p>Drag to pan and scroll or tap <strong>+ / &minus;</strong> to zoom. Click any pin to open its intel card. Use <strong>Zones: ON/OFF</strong> to toggle rarity-colored search boundaries (solid = exact room/safe, fine dash = POI footprint, wide dash = roaming Commander patrol) and <strong>Recenter</strong> to reset the view.</p>
+            </article>
+            <article class="help-card">
+              <h3 class="help-card-title">2. Search &amp; Filters</h3>
+              <p>Filter the 175 pins by <strong>Search Intel</strong> (name or POI). <strong>Rarity Tiers</strong> apply to Crafting Resources, 3D Printer Ingredients, and Key Rooms; all other <strong>Tactical Locations</strong> are grouped separately with <strong>Fixed Spawn</strong> vs. <strong>Random Spawn</strong> filters.</p>
+            </article>
+            <article class="help-card">
+              <h3 class="help-card-title">3. Location Confidence Score</h3>
+              <p>Every pin includes a <strong>0–100% reliability rating</strong> based on verified drop odds and spawn stability: <strong>85%+</strong> (Very High / fixed), <strong>70–84%</strong> (High), <strong>50–69%</strong> (Medium / rotating), and <strong>&lt;50%</strong> (Low / scarce world loot — consider 3D-printing Epic ingredients when noted).</p>
+            </article>
+            <article class="help-card">
+              <h3 class="help-card-title">4. Phone &amp; Squad Tips</h3>
+              <p>On mobile, use the bottom bar to open <strong>Intel &amp; Filters</strong>, toggle <strong>Zones</strong>, or <strong>Recenter</strong>. Tapping any pin in the list closes the sheet and flies straight to it on the map. Press <code>Esc</code> anytime on desktop to close popups or dialogs.</p>
+            </article>
+          </div>
+        </div>
+        <div class="hud-modal-footer hud-modal-footer--split">
+          <button id="help-open-changelog-btn" class="hud-btn" type="button">View Release Notes (v1.1)</button>
+          <button id="close-help-done-btn" class="auth-submit-btn hud-modal-action" type="button">Got It</button>
+        </div>
+      </div>
     </div>
 
     <script type="module" src="/src/main.js"></script>

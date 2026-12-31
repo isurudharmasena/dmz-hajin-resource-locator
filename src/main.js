@@ -3,6 +3,11 @@ import 'leaflet/dist/leaflet.css';
 import './style.css';
 import resourcesData from './data/resources.json';
 import { RARITIES, RARITY_ORDER, getRarity } from './data/rarities.js';
+import {
+  APP_VERSION,
+  RELEASES,
+  VERSION_STORAGE_KEY,
+} from './data/changelog.js';
 
 const PASSCODE_HASH =
   'de3fc3f8e5fbbb87c03f163f77be51c8fd47355e7b2b8ad0d10b104b0a946234';
@@ -18,10 +23,106 @@ const MAP_CONFIG = {
   maxZoom: 2,
 };
 
+const RESOURCE_CATEGORIES = new Set([
+  'Crafting Resources',
+  'Printer Ingredients',
+  'Key Rooms',
+]);
+
+const TACTICAL_CATEGORY_COLORS = {
+  Safes: '#F59E0B',
+  'Irradiated Containers': '#84CC16',
+  'Chemical Lockers': '#14B8A6',
+  'Weapon Manuals': '#EAB308',
+  'Lost Supply Drops': '#FF8A1F',
+  'Lieutenant Spawns': '#E0473F',
+  'Enemy Commander Spawns': '#EF4444',
+  'Squad Spawns': '#22C55E',
+  'Final Exfils': '#38BDF8',
+};
+
+const SPAWN_TYPES = {
+  fixed: {
+    id: 'fixed',
+    label: 'Fixed Spawn',
+    badge: 'Fixed Spawn',
+    color: '#10B981',
+  },
+  randomized: {
+    id: 'randomized',
+    label: 'Random Spawn',
+    badge: 'Random Spawn',
+    color: '#F59E0B',
+  },
+};
+
+const SPAWN_TYPE_ORDER = ['fixed', 'randomized'];
+
+const CATEGORY_GROUPS = [
+  {
+    label: 'Resources, Ingredients & Keys',
+    categories: ['Crafting Resources', 'Printer Ingredients', 'Key Rooms'],
+  },
+  {
+    label: 'Loot & Caches',
+    categories: [
+      'Safes',
+      'Lost Supply Drops',
+      'Irradiated Containers',
+      'Chemical Lockers',
+      'Weapon Manuals',
+    ],
+  },
+  {
+    label: 'Bosses & Targets',
+    categories: ['Lieutenant Spawns', 'Enemy Commander Spawns'],
+  },
+  {
+    label: 'Extraction & Infil',
+    categories: ['Squad Spawns', 'Final Exfils'],
+  },
+];
+
 const allCategories = [...new Set(resourcesData.map((item) => item.category))];
+
 const activeCategories = new Set(allCategories);
 const activeRarities = new Set(RARITY_ORDER);
+const activeSpawnTypes = new Set(SPAWN_TYPE_ORDER);
 let searchQuery = '';
+
+function isResourceItem(item) {
+  return RESOURCE_CATEGORIES.has(item.category);
+}
+
+function getItemAccentColor(item) {
+  if (isResourceItem(item)) {
+    return getRarity(item.rarity).color;
+  }
+  return TACTICAL_CATEGORY_COLORS[item.category] ?? '#38BDF8';
+}
+
+function getItemBadgeMeta(item) {
+  if (isResourceItem(item)) {
+    const rarity = getRarity(item.rarity);
+    return { label: rarity.label, color: rarity.color };
+  }
+  const spawn = SPAWN_TYPES[item.spawnType] ?? SPAWN_TYPES.randomized;
+  return { label: spawn.badge, color: spawn.color };
+}
+
+function getCategorySpawnStatus(category) {
+  const types = new Set(
+    resourcesData
+      .filter((item) => item.category === category && item.spawnType)
+      .map((item) => item.spawnType)
+  );
+  if (types.size === 1) {
+    return types.has('fixed')
+      ? { label: 'Fixed Spawn', cls: 'infil-tag--fixed' }
+      : { label: 'Random Spawn', cls: 'infil-tag--randomized' };
+  }
+  return { label: 'Mixed Spawn', cls: 'infil-tag--mixed' };
+}
 
 const urlParams = new URLSearchParams(window.location.search);
 const isEditModeAvailable = urlParams.get('edit') === 'true';
@@ -69,6 +170,7 @@ const passcodeInputEl = document.getElementById('passcode-input');
 const authErrorEl = document.getElementById('auth-error');
 const searchInputEl = document.getElementById('search-input');
 const rarityFilterContainer = document.getElementById('rarity-filters');
+const spawnTypeFilterContainer = document.getElementById('spawn-type-filters');
 const categoryFilterContainer = document.getElementById('category-filters');
 const resourceListEl = document.getElementById('resource-list');
 const markerCountEl = document.getElementById('marker-count');
@@ -85,6 +187,19 @@ const closeMobilePanelBtn = document.getElementById('close-mobile-panel-btn');
 const mobileMarkerCountEl = document.getElementById('mobile-marker-count');
 const mobileZonesBtn = document.getElementById('mobile-zones-btn');
 const mobileRecenterBtn = document.getElementById('mobile-recenter-btn');
+const openChangelogBtn = document.getElementById('open-changelog-btn');
+const versionPillTextEl = document.getElementById('version-pill-text');
+const versionNewDotEl = document.getElementById('version-new-dot');
+const changelogModalEl = document.getElementById('changelog-modal');
+const changelogEyebrowEl = document.getElementById('changelog-eyebrow');
+const changelogBodyEl = document.getElementById('changelog-body');
+const closeChangelogBtn = document.getElementById('close-changelog-btn');
+const ackChangelogBtn = document.getElementById('ack-changelog-btn');
+const openHelpBtn = document.getElementById('open-help-btn');
+const helpModalEl = document.getElementById('help-modal');
+const closeHelpBtn = document.getElementById('close-help-btn');
+const closeHelpDoneBtn = document.getElementById('close-help-done-btn');
+const helpOpenChangelogBtn = document.getElementById('help-open-changelog-btn');
 const mobileMediaQuery = window.matchMedia('(max-width: 768px)');
 
 function isMobileViewport() {
@@ -127,19 +242,27 @@ function matchesSearch(item) {
 }
 
 function getFilteredResources() {
-  return resourcesData.filter(
-    (item) =>
-      matchesSearch(item) &&
-      activeRarities.has(item.rarity) &&
-      activeCategories.has(item.category)
-  );
+  return resourcesData.filter((item) => {
+    if (!matchesSearch(item) || !activeCategories.has(item.category)) {
+      return false;
+    }
+    if (isResourceItem(item)) {
+      return activeRarities.has(item.rarity);
+    }
+    return activeSpawnTypes.has(item.spawnType);
+  });
 }
 
-function createPinIcon(item, rarity) {
-  const tierModifier =
-    rarity.id === 'Ultra'
+function createPinIcon(item, accentColor) {
+  const tierModifier = isResourceItem(item)
+    ? item.rarity === 'Ultra'
       ? ' pin-wrapper--ultra'
-      : rarity.id === 'Legendary'
+      : item.rarity === 'Legendary'
+        ? ' pin-wrapper--legendary'
+        : ''
+    : item.category === 'Enemy Commander Spawns'
+      ? ' pin-wrapper--ultra'
+      : item.category === 'Lieutenant Spawns'
         ? ' pin-wrapper--legendary'
         : '';
 
@@ -154,7 +277,7 @@ function createPinIcon(item, rarity) {
   return L.divIcon({
     className: '',
     html: `
-      <div class="pin-wrapper${tierModifier}${hasIcon ? ' pin-wrapper--has-icon' : ''}${isPortrait ? ' pin-wrapper--portrait' : ''}" style="--pin-color: ${rarity.color}">
+      <div class="pin-wrapper${tierModifier}${hasIcon ? ' pin-wrapper--has-icon' : ''}${isPortrait ? ' pin-wrapper--portrait' : ''}" style="--pin-color: ${accentColor}">
         <div class="pin-head">
           ${headContent}
         </div>
@@ -170,6 +293,7 @@ function createPinIcon(item, rarity) {
 function updateToggleAllButton() {
   const allSelected =
     activeRarities.size === RARITY_ORDER.length &&
+    activeSpawnTypes.size === SPAWN_TYPE_ORDER.length &&
     activeCategories.size === allCategories.length;
   toggleAllBtn.textContent = allSelected ? 'Clear All' : 'Show All';
   toggleAllBtn.setAttribute(
@@ -183,7 +307,11 @@ function renderRarityFilters() {
 
   const countsByRarity = new Map(RARITY_ORDER.map((tier) => [tier, 0]));
   resourcesData.forEach((item) => {
-    if (matchesSearch(item) && activeCategories.has(item.category)) {
+    if (
+      isResourceItem(item) &&
+      matchesSearch(item) &&
+      activeCategories.has(item.category)
+    ) {
       countsByRarity.set(item.rarity, (countsByRarity.get(item.rarity) ?? 0) + 1);
     }
   });
@@ -219,12 +347,66 @@ function renderRarityFilters() {
   });
 }
 
+function renderSpawnTypeFilters() {
+  spawnTypeFilterContainer.innerHTML = '';
+
+  const countsBySpawn = new Map(SPAWN_TYPE_ORDER.map((t) => [t, 0]));
+  resourcesData.forEach((item) => {
+    if (
+      !isResourceItem(item) &&
+      matchesSearch(item) &&
+      activeCategories.has(item.category)
+    ) {
+      countsBySpawn.set(
+        item.spawnType,
+        (countsBySpawn.get(item.spawnType) ?? 0) + 1
+      );
+    }
+  });
+
+  SPAWN_TYPE_ORDER.forEach((typeId) => {
+    const meta = SPAWN_TYPES[typeId];
+    const isActive = activeSpawnTypes.has(typeId);
+    const count = countsBySpawn.get(typeId) ?? 0;
+
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `rarity-toggle${isActive ? '' : ' is-inactive'}`;
+    btn.style.setProperty('--tier-color', meta.color);
+    btn.setAttribute('aria-pressed', String(isActive));
+    btn.innerHTML = `
+      <span class="rarity-toggle-left">
+        <span class="chip-swatch" style="background: ${meta.color}"></span>
+        <span>${meta.label}</span>
+      </span>
+      <span class="rarity-count">${count}</span>
+    `;
+
+    btn.addEventListener('click', () => {
+      if (activeSpawnTypes.has(typeId)) {
+        activeSpawnTypes.delete(typeId);
+      } else {
+        activeSpawnTypes.add(typeId);
+      }
+      renderDashboard();
+    });
+
+    spawnTypeFilterContainer.appendChild(btn);
+  });
+}
+
 function renderCategoryFilters() {
   categoryFilterContainer.innerHTML = '';
 
   const countsByCategory = new Map(allCategories.map((category) => [category, 0]));
   resourcesData.forEach((item) => {
-    if (matchesSearch(item) && activeRarities.has(item.rarity)) {
+    if (!matchesSearch(item)) {
+      return;
+    }
+    const subMatch = isResourceItem(item)
+      ? activeRarities.has(item.rarity)
+      : activeSpawnTypes.has(item.spawnType);
+    if (subMatch) {
       countsByCategory.set(
         item.category,
         (countsByCategory.get(item.category) ?? 0) + 1
@@ -232,45 +414,93 @@ function renderCategoryFilters() {
     }
   });
 
-  allCategories.forEach((category) => {
-    const isChecked = activeCategories.has(category);
-    const count = countsByCategory.get(category) ?? 0;
-
-    const label = document.createElement('label');
-    label.className = 'category-checkbox-row';
-
-    const left = document.createElement('span');
-    left.className = 'category-checkbox-left';
-
-    const checkbox = document.createElement('input');
-    checkbox.type = 'checkbox';
-    checkbox.checked = isChecked;
-    checkbox.addEventListener('change', () => {
-      if (checkbox.checked) {
-        activeCategories.add(category);
-      } else {
-        activeCategories.delete(category);
+  const groupedCats = new Set();
+  const groupsToRender = CATEGORY_GROUPS.map((group) => ({
+    label: group.label,
+    categories: group.categories.filter((cat) => {
+      if (allCategories.includes(cat)) {
+        groupedCats.add(cat);
+        return true;
       }
-      renderDashboard();
+      return false;
+    }),
+  })).filter((group) => group.categories.length > 0);
+
+  const ungrouped = allCategories.filter((cat) => !groupedCats.has(cat));
+  if (ungrouped.length > 0) {
+    groupsToRender.push({ label: 'Other', categories: ungrouped });
+  }
+
+  groupsToRender.forEach((group) => {
+    const heading = document.createElement('div');
+    heading.className = 'category-subgroup-label';
+    heading.textContent = group.label;
+    categoryFilterContainer.appendChild(heading);
+
+    group.categories.forEach((category) => {
+      const isTactical = !RESOURCE_CATEGORIES.has(category);
+      const isChecked = activeCategories.has(category);
+      const count = countsByCategory.get(category) ?? 0;
+
+      const label = document.createElement('label');
+      label.className = 'category-checkbox-row';
+
+      const left = document.createElement('span');
+      left.className = 'category-checkbox-left';
+
+      const checkbox = document.createElement('input');
+      checkbox.type = 'checkbox';
+      checkbox.checked = isChecked;
+      checkbox.addEventListener('change', () => {
+        if (checkbox.checked) {
+          activeCategories.add(category);
+        } else {
+          activeCategories.delete(category);
+        }
+        renderDashboard();
+      });
+
+      left.appendChild(checkbox);
+
+      if (isTactical) {
+        const swatch = document.createElement('span');
+        swatch.className = 'cat-swatch';
+        swatch.style.background = TACTICAL_CATEGORY_COLORS[category] ?? '#38BDF8';
+        left.appendChild(swatch);
+      }
+
+      const text = document.createElement('span');
+      text.textContent = category;
+      left.appendChild(text);
+
+      const right = document.createElement('span');
+      right.className = 'category-checkbox-right';
+
+      if (isTactical) {
+        const status = getCategorySpawnStatus(category);
+        const tag = document.createElement('span');
+        tag.className = `infil-tag ${status.cls}`;
+        tag.textContent = status.label;
+        right.appendChild(tag);
+      }
+
+      const countEl = document.createElement('span');
+      countEl.className = 'category-count';
+      countEl.textContent = String(count);
+      right.appendChild(countEl);
+
+      label.appendChild(left);
+      label.appendChild(right);
+      categoryFilterContainer.appendChild(label);
     });
-
-    const text = document.createElement('span');
-    text.textContent = category;
-
-    const countEl = document.createElement('span');
-    countEl.className = 'category-count';
-    countEl.textContent = String(count);
-
-    left.appendChild(checkbox);
-    left.appendChild(text);
-    label.appendChild(left);
-    label.appendChild(countEl);
-    categoryFilterContainer.appendChild(label);
   });
 }
 
-function getZoneStyle(item, rarity, highlighted = false) {
-  const isHighTier = rarity.id === 'Legendary' || rarity.id === 'Ultra';
+function getZoneStyle(item, accentColor, highlighted = false) {
+  const isHighTier =
+    item.rarity === 'Legendary' ||
+    item.rarity === 'Ultra' ||
+    item.category === 'Enemy Commander Spawns';
   const dashArray =
     item.zoneType === 'patrol'
       ? '8 6'
@@ -279,8 +509,8 @@ function getZoneStyle(item, rarity, highlighted = false) {
         : null;
 
   return {
-    color: rarity.color,
-    fillColor: rarity.color,
+    color: accentColor,
+    fillColor: accentColor,
     weight: highlighted ? 2.5 : isHighTier ? 1.8 : 1.4,
     opacity: highlighted ? 0.92 : isHighTier ? 0.58 : 0.42,
     fillOpacity: highlighted ? 0.24 : isHighTier ? 0.12 : 0.09,
@@ -293,6 +523,14 @@ function getZoneLabel(zoneType) {
   if (zoneType === 'patrol') return 'Commander Patrol Zone';
   if (zoneType === 'exact') return 'Exact Building / Room Radius';
   return 'POI Search Boundary';
+}
+
+function getConfidenceColor(score) {
+  if (score >= 85) return '#10B981';
+  if (score >= 70) return '#38BDF8';
+  if (score >= 50) return '#F59E0B';
+  if (score >= 25) return '#F97316';
+  return '#EF4444';
 }
 
 function renderMarkersAndList() {
@@ -313,11 +551,12 @@ function renderMarkersAndList() {
   }
 
   filtered.forEach((item) => {
-    const rarity = getRarity(item.rarity);
+    const accentColor = getItemAccentColor(item);
+    const badge = getItemBadgeMeta(item);
     const radius = Number(item.radius) || 120;
     const zoneCircle = L.circle(item.coords, {
       radius,
-      ...getZoneStyle(item, rarity, false),
+      ...getZoneStyle(item, accentColor, false),
     });
 
     if (showProximityZones) {
@@ -325,12 +564,41 @@ function renderMarkersAndList() {
     }
 
     const marker = L.marker(item.coords, {
-      icon: createPinIcon(item, rarity),
+      icon: createPinIcon(item, accentColor),
     });
 
     const popupIconHtml = item.icon
-      ? `<div class="popup-icon-frame" style="--pill-color: ${rarity.color}"><img class="popup-icon" src="${escapeHtml(item.icon)}" alt="${escapeHtml(item.name)}" /></div>`
+      ? `<div class="popup-icon-frame" style="--pill-color: ${accentColor}"><img class="popup-icon" src="${escapeHtml(item.icon)}" alt="${escapeHtml(item.name)}" /></div>`
       : '';
+
+    const inGameHintHtml = item.inGameHint
+      ? `
+        <div class="popup-ingame">
+          <div class="popup-block-label">In-Game DMZ Description</div>
+          <p class="popup-ingame-text">&ldquo;${escapeHtml(item.inGameHint)}&rdquo;</p>
+        </div>
+      `
+      : '';
+
+    const conf = item.confidence;
+    const confColor = conf ? getConfidenceColor(conf.score) : '#8ea0b5';
+    const confidenceHtml = conf
+      ? `
+        <div class="popup-confidence" style="--conf-color: ${confColor}">
+          <div class="popup-confidence-head">
+            <span class="popup-block-label">Location Confidence</span>
+            <span class="confidence-value">${conf.score}% &middot; ${escapeHtml(conf.tier)}</span>
+          </div>
+          <div class="confidence-track" aria-hidden="true">
+            <div class="confidence-fill" style="width: ${conf.score}%"></div>
+          </div>
+          <div class="confidence-rationale">${escapeHtml(conf.rationale)}</div>
+        </div>
+      `
+      : '';
+
+    const cluesText = item.communityClues || item.notes;
+    const cluesLabel = item.communityClues ? 'Community Clues &amp; Drop Odds' : 'Tactical Notes';
 
     const sourceHtml = item.source
       ? `<div class="popup-source">${escapeHtml(getZoneLabel(item.zoneType))} &middot; ${escapeHtml(item.source)}</div>`
@@ -340,7 +608,7 @@ function renderMarkersAndList() {
       <div class="popup-card">
         <div class="popup-header">
           <span class="popup-category">${escapeHtml(item.category)}</span>
-          <span class="rarity-pill" style="--pill-color: ${rarity.color}">${escapeHtml(rarity.label)}</span>
+          <span class="rarity-pill" style="--pill-color: ${badge.color}">${escapeHtml(badge.label)}</span>
         </div>
         <div class="popup-title-row">
           ${popupIconHtml}
@@ -349,32 +617,37 @@ function renderMarkersAndList() {
             <div class="popup-poi">${escapeHtml(item.poi)}</div>
           </div>
         </div>
-        <p class="popup-notes">${escapeHtml(item.notes)}</p>
+        ${inGameHintHtml}
+        ${confidenceHtml}
+        <div class="popup-clues">
+          <div class="popup-block-label">${cluesLabel}</div>
+          <p class="popup-notes">${escapeHtml(cluesText)}</p>
+        </div>
         ${sourceHtml}
       </div>
     `);
 
     marker.on('mouseover', () => {
       if (showProximityZones) {
-        zoneCircle.setStyle(getZoneStyle(item, rarity, true));
+        zoneCircle.setStyle(getZoneStyle(item, accentColor, true));
       }
     });
 
     marker.on('mouseout', () => {
       if (showProximityZones && !marker.isPopupOpen()) {
-        zoneCircle.setStyle(getZoneStyle(item, rarity, false));
+        zoneCircle.setStyle(getZoneStyle(item, accentColor, false));
       }
     });
 
     marker.on('popupopen', () => {
       if (showProximityZones) {
-        zoneCircle.setStyle(getZoneStyle(item, rarity, true));
+        zoneCircle.setStyle(getZoneStyle(item, accentColor, true));
       }
     });
 
     marker.on('popupclose', () => {
       if (showProximityZones) {
-        zoneCircle.setStyle(getZoneStyle(item, rarity, false));
+        zoneCircle.setStyle(getZoneStyle(item, accentColor, false));
       }
     });
 
@@ -384,20 +657,27 @@ function renderMarkersAndList() {
       ? `<img class="resource-thumb" src="${escapeHtml(item.icon)}" alt="" loading="lazy" decoding="async" />`
       : '';
 
+    const listConfHtml = conf
+      ? `<span class="list-confidence" style="--conf-color: ${confColor}" title="Location confidence: ${conf.score}% (${escapeHtml(conf.tier)})">${conf.score}%</span>`
+      : '';
+
     const li = document.createElement('li');
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'resource-item';
-    btn.style.setProperty('--item-color', rarity.color);
+    btn.style.setProperty('--item-color', accentColor);
     btn.innerHTML = `
       <div class="resource-item-row">
         ${listIconHtml}
         <div class="resource-item-body">
           <div class="resource-item-top">
             <span class="resource-name">${escapeHtml(item.name)}</span>
-            <span class="rarity-pill" style="--pill-color: ${rarity.color}">${escapeHtml(rarity.label)}</span>
+            <span class="rarity-pill" style="--pill-color: ${badge.color}">${escapeHtml(badge.label)}</span>
           </div>
-          <div class="resource-meta">${escapeHtml(item.poi)} &middot; ${escapeHtml(item.category)}</div>
+          <div class="resource-meta-row">
+            <span class="resource-meta">${escapeHtml(item.poi)} &middot; ${escapeHtml(item.category)}</span>
+            ${listConfHtml}
+          </div>
         </div>
       </div>
     `;
@@ -420,6 +700,7 @@ function renderMarkersAndList() {
 function renderDashboard() {
   updateToggleAllButton();
   renderRarityFilters();
+  renderSpawnTypeFilters();
   renderCategoryFilters();
   renderMarkersAndList();
 }
@@ -469,13 +750,16 @@ searchInputEl.addEventListener('input', (event) => {
 toggleAllBtn.addEventListener('click', () => {
   const allSelected =
     activeRarities.size === RARITY_ORDER.length &&
+    activeSpawnTypes.size === SPAWN_TYPE_ORDER.length &&
     activeCategories.size === allCategories.length;
 
   if (allSelected) {
     activeRarities.clear();
+    activeSpawnTypes.clear();
     activeCategories.clear();
   } else {
     RARITY_ORDER.forEach((tier) => activeRarities.add(tier));
+    SPAWN_TYPE_ORDER.forEach((t) => activeSpawnTypes.add(t));
     allCategories.forEach((category) => activeCategories.add(category));
   }
 
@@ -519,7 +803,18 @@ mobileBackdropEl.addEventListener('click', () => {
 });
 
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && appShellEl.classList.contains('mobile-panel-open')) {
+  if (event.key !== 'Escape') {
+    return;
+  }
+  if (!helpModalEl.hidden) {
+    closeHelpModal();
+    return;
+  }
+  if (!changelogModalEl.hidden) {
+    closeChangelogModal(true);
+    return;
+  }
+  if (appShellEl.classList.contains('mobile-panel-open')) {
     setMobilePanelOpen(false);
   }
 });
@@ -599,6 +894,83 @@ async function sha256Hex(value) {
     .join('');
 }
 
+function hasUnseenUpdate() {
+  try {
+    return localStorage.getItem(VERSION_STORAGE_KEY) !== APP_VERSION;
+  } catch {
+    return true;
+  }
+}
+
+function markVersionSeen() {
+  try {
+    localStorage.setItem(VERSION_STORAGE_KEY, APP_VERSION);
+  } catch {
+    // Ignore storage errors
+  }
+  versionNewDotEl.hidden = true;
+}
+
+function renderChangelog() {
+  versionPillTextEl.textContent = APP_VERSION;
+  versionNewDotEl.hidden = !hasUnseenUpdate();
+  changelogEyebrowEl.textContent = `NEW UPDATE // ${APP_VERSION}`;
+  changelogBodyEl.innerHTML = RELEASES.map(
+    (release, idx) => `
+      <section class="release-block${idx === 0 ? ' release-block--latest' : ''}">
+        <div class="release-head">
+          <span class="release-version">${escapeHtml(release.version)}</span>
+          <span class="release-date">${escapeHtml(release.date)}</span>
+        </div>
+        <h3 class="release-title">${escapeHtml(release.title)}</h3>
+        <ul class="release-list">
+          ${release.highlights.map((line) => `<li>${escapeHtml(line)}</li>`).join('')}
+        </ul>
+      </section>
+    `
+  ).join('');
+}
+
+function openChangelogModal() {
+  helpModalEl.hidden = true;
+  changelogModalEl.hidden = false;
+}
+
+function closeChangelogModal(acknowledge = true) {
+  changelogModalEl.hidden = true;
+  if (acknowledge) {
+    markVersionSeen();
+  }
+}
+
+function openHelpModal() {
+  changelogModalEl.hidden = true;
+  helpModalEl.hidden = false;
+}
+
+function closeHelpModal() {
+  helpModalEl.hidden = true;
+}
+
+openChangelogBtn.addEventListener('click', openChangelogModal);
+closeChangelogBtn.addEventListener('click', () => closeChangelogModal(true));
+ackChangelogBtn.addEventListener('click', () => closeChangelogModal(true));
+changelogModalEl.addEventListener('click', (event) => {
+  if (event.target === changelogModalEl) {
+    closeChangelogModal(true);
+  }
+});
+
+openHelpBtn.addEventListener('click', openHelpModal);
+closeHelpBtn.addEventListener('click', closeHelpModal);
+closeHelpDoneBtn.addEventListener('click', closeHelpModal);
+helpOpenChangelogBtn.addEventListener('click', openChangelogModal);
+helpModalEl.addEventListener('click', (event) => {
+  if (event.target === helpModalEl) {
+    closeHelpModal();
+  }
+});
+
 function unlockDashboard() {
   authGateEl.hidden = true;
   appShellEl.classList.remove('is-locked');
@@ -606,6 +978,10 @@ function unlockDashboard() {
     map.invalidateSize();
     map.fitBounds(bounds);
   }, 50);
+
+  if (hasUnseenUpdate()) {
+    openChangelogModal();
+  }
 }
 
 function initPasscodeGate() {
@@ -641,6 +1017,7 @@ function initPasscodeGate() {
   });
 }
 
+renderChangelog();
 syncZonesButtons();
 syncPinPickerUi();
 renderDashboard();
