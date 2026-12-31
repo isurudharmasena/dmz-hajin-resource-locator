@@ -94,7 +94,7 @@ const CATEGORY_GROUPS = [
 
 const allCategories = [...new Set(resourcesData.map((item) => item.category))];
 
-const activeCategories = new Set(allCategories);
+const activeCategories = new Set(['Crafting Resources']);
 const activeRarities = new Set(RARITY_ORDER);
 const activeSpawnTypes = new Set(SPAWN_TYPE_ORDER);
 let searchQuery = '';
