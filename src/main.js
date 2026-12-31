@@ -29,6 +29,12 @@ const RESOURCE_CATEGORIES = new Set([
   'Key Rooms',
 ]);
 
+const NO_ZONE_CATEGORIES = new Set([
+  'Key Rooms',
+  'Squad Spawns',
+  'Final Exfils',
+]);
+
 const TACTICAL_CATEGORY_COLORS = {
   Safes: '#F59E0B',
   'Irradiated Containers': '#84CC16',
@@ -553,14 +559,19 @@ function renderMarkersAndList() {
   filtered.forEach((item) => {
     const accentColor = getItemAccentColor(item);
     const badge = getItemBadgeMeta(item);
-    const radius = Number(item.radius) || 120;
-    const zoneCircle = L.circle(item.coords, {
-      radius,
-      ...getZoneStyle(item, accentColor, false),
-    });
+    const hasZone = !NO_ZONE_CATEGORIES.has(item.category);
+    let zoneCircle = null;
 
-    if (showProximityZones) {
-      zoneCircle.addTo(zoneLayer);
+    if (hasZone) {
+      const radius = Number(item.radius) || 120;
+      zoneCircle = L.circle(item.coords, {
+        radius,
+        ...getZoneStyle(item, accentColor, false),
+      });
+
+      if (showProximityZones) {
+        zoneCircle.addTo(zoneLayer);
+      }
     }
 
     const marker = L.marker(item.coords, {
@@ -601,7 +612,7 @@ function renderMarkersAndList() {
     const cluesLabel = item.communityClues ? 'Community Clues &amp; Drop Odds' : 'Tactical Notes';
 
     const sourceHtml = item.source
-      ? `<div class="popup-source">${escapeHtml(getZoneLabel(item.zoneType))} &middot; ${escapeHtml(item.source)}</div>`
+      ? `<div class="popup-source">${hasZone ? `${escapeHtml(getZoneLabel(item.zoneType))} &middot; ` : ''}${escapeHtml(item.source)}</div>`
       : '';
 
     marker.bindPopup(`
@@ -627,29 +638,31 @@ function renderMarkersAndList() {
       </div>
     `);
 
-    marker.on('mouseover', () => {
-      if (showProximityZones) {
-        zoneCircle.setStyle(getZoneStyle(item, accentColor, true));
-      }
-    });
+    if (zoneCircle) {
+      marker.on('mouseover', () => {
+        if (showProximityZones) {
+          zoneCircle.setStyle(getZoneStyle(item, accentColor, true));
+        }
+      });
 
-    marker.on('mouseout', () => {
-      if (showProximityZones && !marker.isPopupOpen()) {
-        zoneCircle.setStyle(getZoneStyle(item, accentColor, false));
-      }
-    });
+      marker.on('mouseout', () => {
+        if (showProximityZones && !marker.isPopupOpen()) {
+          zoneCircle.setStyle(getZoneStyle(item, accentColor, false));
+        }
+      });
 
-    marker.on('popupopen', () => {
-      if (showProximityZones) {
-        zoneCircle.setStyle(getZoneStyle(item, accentColor, true));
-      }
-    });
+      marker.on('popupopen', () => {
+        if (showProximityZones) {
+          zoneCircle.setStyle(getZoneStyle(item, accentColor, true));
+        }
+      });
 
-    marker.on('popupclose', () => {
-      if (showProximityZones) {
-        zoneCircle.setStyle(getZoneStyle(item, accentColor, false));
-      }
-    });
+      marker.on('popupclose', () => {
+        if (showProximityZones) {
+          zoneCircle.setStyle(getZoneStyle(item, accentColor, false));
+        }
+      });
+    }
 
     marker.addTo(markerLayer);
 
